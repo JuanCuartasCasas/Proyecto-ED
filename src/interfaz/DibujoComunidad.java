@@ -129,7 +129,7 @@ class DibujoComunidad extends JComponent {
             posEstudiante[i][1] = cy + radioY * Math.sin(angulo);
         }
 
-        // aristas estudiante–deporte
+        // una línea por cada deporte que practica cada estudiante
         Estilo.linea(g, new Color(0x9F, 0xB3, 0xC8), 1.3f);
         for (int i = 0; i < estudiantes.length; i++) {
             for (Estudiante.Practica p : estudiantes[i].getPractica()) {

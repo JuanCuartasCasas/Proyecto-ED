@@ -105,7 +105,7 @@ En los costos, *n* es la cantidad de estudiantes, *d* la de deportes, *m* la de 
 | **AVL de estudiantes** (clave: ID) | Registrar, consultar y eliminar por ID | RF1, RF2, RF3 | O(log n)  |
 | **AVL de cada comunidad** (clave: ID) | Guardar a los miembros de una comunidad ordenados por ID | RF4 | O(log n) por miembro |
 | **AVL de deportes** (clave: nombre normalizado) | Buscar o crear cada deporte al registrar | RF1 | O(log d) |
-| **Listas doblemente enlazadas (DLL)** | Relación estudiante–deporte: cada estudiante tiene una DLL de deportes que practica y otra de los que le interesan; cada deporte tiene una DLL de practicantes | RF1, RF3, RF4, RF5 | Quitar un estudiante de la DLL de un deporte a partir de su referencia: O(1) |
+| **Listas doblemente enlazadas (DLL)** | Relación entre estudiantes y deportes: cada estudiante tiene una DLL de deportes que practica y otra de los que le interesan; cada deporte tiene una DLL de practicantes | RF1, RF3, RF4, RF5 | Quitar un estudiante de la DLL de un deporte a partir de su referencia: O(1) |
 | **Cola** | Recorrido por anchura del grafo bipartito | RF4, RF5, RF6 | O(V + E), con V = n + d y E = m; las comunidades cuestan O(n log n + m) porque cada miembro se inserta en el AVL de su comunidad |
 | **AVL del ranking** (clave: número de practicantes, nombre) | Listar deportes de más a menos practicantes con un recorrido inorden | RF7 | Listar: O(d); actualizar un deporte: O(log d) |
 
