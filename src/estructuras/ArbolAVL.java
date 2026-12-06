@@ -224,6 +224,36 @@ public class ArbolAVL<K extends Comparable<K>, V> {
         dibujar(nodo.izquierdo, sangria + "        ", texto);
     }
 
+    // recibe la forma del árbol para dibujarlo: cada nodo con su nivel (la raíz es 0) y su posición en el
+    // recorrido inorden (que da la coordenada horizontal), y cada arista como pareja de posiciones
+    public interface VisitaDibujo<K> {
+        void nodo(K clave, int altura, int nivel, int orden);
+
+        void arista(int ordenPadre, int ordenHijo);
+    }
+
+    public void recorrerParaDibujar(VisitaDibujo<K> visita) { // O(n)
+        recorrerParaDibujar(raiz, 0, new int[1], visita);
+    }
+
+    // retorna la posición inorden del nodo, o -1 si es null
+    private int recorrerParaDibujar(Nodo<K, V> nodo, int nivel, int[] contador, VisitaDibujo<K> visita) {
+        if (nodo == null) {
+            return -1;
+        }
+        int izquierdo = recorrerParaDibujar(nodo.izquierdo, nivel + 1, contador, visita);
+        int orden = contador[0]++;
+        int derecho = recorrerParaDibujar(nodo.derecho, nivel + 1, contador, visita);
+        visita.nodo(nodo.clave, nodo.altura, nivel, orden);
+        if (izquierdo >= 0) {
+            visita.arista(orden, izquierdo);
+        }
+        if (derecho >= 0) {
+            visita.arista(orden, derecho);
+        }
+        return orden;
+    }
+
     private void revisarClave(K clave) {
         if (clave == null) {
             throw new IllegalArgumentException("La clave no puede ser null");

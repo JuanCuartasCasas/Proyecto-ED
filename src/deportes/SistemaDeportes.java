@@ -14,7 +14,7 @@ import estructuras.Queue;
 // estudiantes están conectados directamente si comparten un deporte, e indirectamente si hay una cadena de
 // estudiantes que comparten deportes entre sí. Las comunidades y la conexión se calculan recorriendo ese
 // grafo por anchura con la cola.
-public class SistemaDeportes {
+public class SistemaDeportes implements Sistema {
 
     // los deportes que se crean al registrar estudiantes no tienen límite de cupos
     private static final int SIN_LIMITE_DE_CUPOS = Integer.MAX_VALUE;
@@ -120,6 +120,27 @@ public class SistemaDeportes {
             }
         }
         return listaComunidades;
+    }
+
+    // si dos estudiantes están en la misma comunidad: recorrido por anchura desde el primero hasta encontrar
+    // al segundo (o recorrer toda su comunidad sin encontrarlo)
+    @Override
+    public boolean mismaComunidad(int idA, int idB) { // O(n + m)
+        Estudiante a = buscarObligatorio(idA);
+        Estudiante b = buscarObligatorio(idB);
+        if (a == b) {
+            return true;
+        }
+        numeroRecorrido++;
+        Queue<Estudiante> cola = new Queue<>();
+        visitar(a, null, cola);
+        while (!cola.isEmpty()) {
+            encolarVecinos(cola.dequeue(), cola, false);
+            if (b.marcaVisita == numeroRecorrido) {
+                return true;
+            }
+        }
+        return false;
     }
 
     // RF5 y RF6. Conexión con alguien que practica uno de los deportes de interés del estudiante: recorrido por
