@@ -187,8 +187,10 @@ public class SistemaDeportesFinal implements Sistema {
 
     // RF5 y RF6. Primero los conjuntos disjuntos dicen si la conexión existe: existe si algún deporte de
     // interés está en el mismo conjunto que el estudiante (alguien de su comunidad lo practica). Si no existe,
-    // se responde en O(i α(n)) sin recorrer nada. Si existe, un recorrido por anchura en el grafo encuentra el
-    // camino más corto hasta un deporte de interés; el estudiante anterior a ese deporte es el contacto
+    // se responde en O(i α(n)) sin recorrer nada. Si existe, un recorrido por anchura en el grafo busca el
+    // estudiante más cercano que practique un deporte de interés. La condición se revisa en los vértices de
+    // estudiantes al descubrirlos: así el recorrido se detiene en el primer contacto, sin tener que encolar a
+    // todos los practicantes de un deporte popular antes de llegar al vértice del deporte de interés
     @Override
     public DLL<Estudiante> buscarConexion(int id) { // O(i α(n)) si no existe; O(i + n + m) si existe
         Estudiante origen = buscarObligatorio(id);
@@ -207,8 +209,8 @@ public class SistemaDeportesFinal implements Sistema {
             return camino;
         }
         int busqueda = numeroBusqueda;
-        DLL<Integer> vertices = grafo.caminoMasCorto(origen.vertice, v -> marcaInteres[v] == busqueda);
-        // el camino alterna estudiante, deporte, estudiante...; termina en el deporte de interés
+        DLL<Integer> vertices = grafo.caminoMasCorto(origen.vertice, v -> practicaInteresMarcado(v, busqueda));
+        // el camino alterna estudiante, deporte, estudiante...; termina en el contacto
         for (DLLNode<Integer> n = vertices.getHead(); n != null; n = n.getNext()) {
             Estudiante estudiante = estudianteEn[n.getData()];
             if (estudiante != null) {
@@ -216,6 +218,20 @@ public class SistemaDeportesFinal implements Sistema {
             }
         }
         return camino;
+    }
+
+    // si en el vértice v hay un estudiante que practica alguno de los deportes marcados en esta búsqueda
+    private boolean practicaInteresMarcado(int v, int busqueda) { // O(p)
+        Estudiante estudiante = estudianteEn[v];
+        if (estudiante == null) {
+            return false;
+        }
+        for (Estudiante.Practica practica : estudiante.getPractica()) {
+            if (marcaInteres[practica.getDeporte().vertice] == busqueda) {
+                return true;
+            }
+        }
+        return false;
     }
 
     @Override
