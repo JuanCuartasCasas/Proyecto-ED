@@ -24,6 +24,9 @@ public class Estudiante implements Comparable<Estudiante> {
     int marcaVisita;
     Estudiante anterior;
 
+    // número del vértice del estudiante en el grafo de SistemaDeportesFinal (-1 si no está en ese grafo)
+    int vertice = -1;
+
     public static class Practica {
 
         private final Deporte deporte;

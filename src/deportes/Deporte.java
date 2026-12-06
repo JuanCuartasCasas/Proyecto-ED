@@ -22,6 +22,9 @@ public class Deporte{
     int marcaVisita;
     int marcaInteres;
 
+    // número del vértice del deporte en el grafo de SistemaDeportesFinal (-1 si no está en ese grafo)
+    int vertice = -1;
+
     public Deporte(int id, String nombre, String horario, int cupos, String tipo_curso, String entrenador){
         this.id = id;
         this.nombreCurso = nombre;

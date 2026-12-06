@@ -11,6 +11,10 @@ public class ClaveRanking implements Comparable<ClaveRanking> {
         this.nombreNormalizado = NormalizadorNombre.normalizar(nombre);
     }
 
+    public int getCantidad() { // O(1)
+        return cantidad;
+    }
+
     @Override
     public int compareTo(ClaveRanking otra) { // O(L), con L la longitud del nombre
         if (cantidad != otra.cantidad) {
