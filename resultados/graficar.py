@@ -1,4 +1,6 @@
 # Lee resultados/tiempos.csv y dibuja las graficas. Uso: python graficar.py [archivo.csv] [prefijo]
+# Si el archivo tiene las dos versiones del sistema (SistemaDeportes y SistemaDeportesFinal), tambien dibuja
+# una grafica que las compara operacion por operacion
 import csv
 import math
 import os
@@ -28,7 +30,7 @@ def leer(ruta):
 
 def modelo(fila):
     t = fila["teorica"]
-    if t == "O(1)":
+    if t in ("O(1)", "O(α(n))", "O(i α(n))"):
         return 1.0
     if t == "O(log n)":
         return math.log2(fila["n"])
@@ -58,7 +60,7 @@ def exponente(lista):
     return sum((x - mx) * (y - my) for x, y in zip(xs, ys)) / sum((x - mx) ** 2 for x in xs)
 
 def esperado(teorica):
-    if teorica == "O(1)":
+    if teorica in ("O(1)", "O(α(n))", "O(i α(n))"):
         return "0"
     if teorica == "O(log n)":
         return "cerca de 0 (crece despacio)"
@@ -72,7 +74,7 @@ def esperado(teorica):
 
 def sube_poco(lista):
     t = lista[0]["teorica"]
-    if t in ("O(1)", "O(log n)"):
+    if t in ("O(1)", "O(log n)", "O(α(n))", "O(i α(n))"):
         return True
     return t == "O(d)" and len({f["d"] for f in lista}) == 1
 
@@ -116,6 +118,40 @@ def dibujar(estructura, grupos, ruta_salida):
     plt.close(fig)
     print("guardada", ruta_salida)
 
+VERSIONES = (("SistemaDeportes", "Entrega 2 (AVL, listas y cola)"),
+             ("SistemaDeportesFinal", "Final (hash, grafo, conjuntos disjuntos, montículo y AVL)"))
+
+def comparar(grupos, ruta_salida):
+    # operaciones que estan en las dos versiones, en el orden en que se midieron
+    operaciones = []
+    for estructura, operacion in grupos:
+        if estructura == VERSIONES[0][0] and (VERSIONES[1][0], operacion) in grupos and operacion not in operaciones:
+            operaciones.append(operacion)
+    if not operaciones:
+        return
+    columnas = min(4, len(operaciones))
+    filas_fig = math.ceil(len(operaciones) / columnas)
+    fig, ejes = plt.subplots(filas_fig, columnas, figsize=(4.2 * columnas, 3.3 * filas_fig), squeeze=False)
+    for ax, operacion in zip(ejes.flat, operaciones):
+        for (estructura, etiqueta), color, marca in zip(VERSIONES, ("#9AA5B1", "#2E5C8A"), ("s", "o")):
+            lista = grupos[(estructura, operacion)]
+            ax.plot([f["n"] for f in lista], [f["mediana"] for f in lista], marker=marca, color=color,
+                    label=etiqueta + ": " + lista[0]["teorica"])
+        ax.set_xscale("log")
+        ax.set_yscale("log")
+        ax.set_title(operacion)
+        ax.set_xlabel("n")
+        ax.set_ylabel("ns por llamada")
+        ax.grid(True, alpha=0.3)
+        ax.legend(fontsize=6.5)
+    for ax in list(ejes.flat)[len(operaciones):]:
+        ax.set_visible(False)
+    fig.suptitle("Entrega 2 frente a la entrega final (mismos datos)")
+    fig.tight_layout()
+    fig.savefig(ruta_salida, dpi=150)
+    plt.close(fig)
+    print("guardada", ruta_salida)
+
 def crecimiento(grupos, ruta_salida):
     with open(ruta_salida, "w", encoding="utf-8", newline="") as archivo:
         w = csv.writer(archivo)
@@ -154,6 +190,7 @@ def main():
 
     for estructura in sorted({f["estructura"] for f in filas}):
         dibujar(estructura, grupos, "%s_%s.png" % (prefijo, estructura))
+    comparar(grupos, prefijo + "_comparacion.png")
     tabla(grupos, prefijo + "_tabla.csv")
     crecimiento(grupos, prefijo + "_crecimiento.csv")
 
