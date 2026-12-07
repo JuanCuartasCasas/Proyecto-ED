@@ -174,12 +174,10 @@ Proyecto-ED/
 │   ├── manual_de_uso.md             cómo usar cada opción del menú
 │   └── capturas/                    imágenes de la interfaz gráfica
 └── test/
-    ├── deportes/PruebasRF2RF7.java        pruebas de RF2 y RF7
+    ├── deportes/PruebasRF2RF7.java  pruebas de RF2 y RF7
     └── pruebas/
-        ├── PruebasSistema.java            estructuras y RF1 a RF7 (52 casos)
-        ├── PruebasNormalizacion.java      nombres de deportes y orden del ranking
-        ├── PruebasComunidades.java        formación, unión y separación de comunidades
-        └── PruebasEntregaFinal.java       estructuras nuevas y equivalencia de las dos versiones (41 casos)
+        ├── PruebasSistema.java      pruebas de las estructuras y de RF1 a RF7 (52 casos)
+        └── PruebasGenerador.java    pruebas del generador de datos (misma semilla, mismos datos)
 ```
 
 Las estructuras de datos están implementadas desde cero; no se usan las colecciones de `java.util`. El código del sistema solo usa de Java el `Scanner` y la lectura de archivos, `java.text.Normalizer` para quitar las tildes y `Comparator` para la prioridad del montículo. La interfaz usa Swing, que viene con el JDK. Las pruebas, el analizador y la generación de datos al azar usan `Random`.
@@ -228,8 +226,10 @@ java -cp out pruebas.PruebasNormalizacion
 java -cp out pruebas.PruebasComunidades
 java -cp out pruebas.PruebasEntregaFinal
 java -cp out deportes.PruebasRF2RF7
+java -cp out pruebas.PruebasGenerador
 ```
 
+`PruebasSistema` imprime PASÓ o FALLÓ por cada caso y termina con código 1 si alguno falla. Incluye casos borde de la lista, la cola y el AVL (eliminar hojas, nodos con un hijo y con dos hijos, 20 000 operaciones al azar y la altura del AVL), cada requisito funcional y una prueba que compara 12 000 conexiones con un cálculo independiente de la distancia mínima. `PruebasRF2RF7` prueba RF2 y RF7 por separado. `PruebasGenerador` comprueba que `GeneradorDatos` da los mismos estudiantes con la misma semilla, que los IDs no se repiten y que ningún deporte sale dos veces en un mismo estudiante; sin eso las mediciones de dos corridas no se podrían comparar.
 `PruebasSistema` imprime PASÓ o FALLÓ por cada caso y termina con código 1 si alguno falla. Incluye casos borde de la lista, la cola y el AVL (eliminar hojas, nodos con un hijo y con dos hijos, 20 000 operaciones al azar y la altura del AVL), cada requisito funcional y una prueba que compara 12 000 conexiones con un cálculo independiente de la distancia mínima. `PruebasNormalizacion` comprueba que un deporte escrito de formas distintas (con o sin tildes, mayúsculas o espacios de más) se reconozca como uno solo y el orden del ranking. `PruebasComunidades` comprueba cuándo se forma una comunidad, cómo se unen dos grupos al registrar a alguien que comparte deporte con ambos y cómo se separan al eliminarlo. `PruebasEntregaFinal` prueba la tabla hash (contra un arreglo como modelo, con colisiones y al crecer), el montículo (heapsort y operaciones mezcladas), los conjuntos disjuntos (contra etiquetas), el grafo (el camino más corto contra una matriz de distancias), el sistema final con los datos de ejemplo y la equivalencia: 12 000 operaciones al azar sobre las dos versiones, comparando los resultados después de cada lote. `PruebasRF2RF7` prueba RF2 y RF7 por separado.
 
 ### Mediciones
@@ -240,6 +240,8 @@ python3 resultados/graficar.py resultados/tiempos_final.csv
 ```
 
 El analizador genera estudiantes al azar con semilla fija y mide cada operación con `System.nanoTime` para n = 1 000, 10 000, 100 000 y 1 000 000 (opciones al inicio de `Analizador.java`, por ejemplo `--tamanos=10000,100000 --vueltas=5`). Mide las estructuras por separado (lista, cola, tabla hash frente al AVL, montículo y conjuntos disjuntos) y las dos versiones del sistema con los mismos datos; `--sistema=entrega2` o `--sistema=final` mide solo una. `graficar.py` dibuja una gráfica por estructura con la curva teórica ajustada, la comparación de las dos versiones, una tabla y las razones de crecimiento entre tamaños.
+
+`tiempos.csv` empieza con líneas que comienzan con `#`: la fecha, la versión de Java, el equipo, las opciones usadas y los datos de cada tamaño (cuántos deportes y cuántas comunidades salieron). Después viene una fila por operación y tamaño, con las columnas `estructura`, `operacion`, `n`, `d` (cantidad de deportes), `ops_por_vuelta` (operaciones que se miden en cada vuelta), `vueltas`, `mediana_ns_por_op`, `minimo_ns_por_op`, `maximo_ns_por_op` (todos en nanosegundos por operación) y `teorica` (el costo esperado). La tabla y las gráficas usan la mediana de las vueltas, y las barras de error van del mínimo al máximo; las vueltas de calentamiento no se guardan.
 
 ## Estado del proyecto
 
