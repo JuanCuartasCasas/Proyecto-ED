@@ -1,0 +1,1002 @@
+# 1000 estudiantes generados con GeneradorDatos (semilla 2026, 30 deportes)
+# id;nombre;deportes que practica;deportes que le interesan
+283;Nicolás Pardo;Softbol;Ajedrez
+564;Mariana Torres;Voleibol,Ciclismo;Patinaje
+493;Samuel León;Voleibol;Fútbol,Patinaje
+775;Tomás Torres;Pesas,Taekwondo,Yoga;Rugby,Karate
+332;Isabella Cruz;Softbol,Pesas,Tenis de mesa;Judo
+542;Gabriela Moreno;Balonmano;Ciclismo
+983;Tomás Ruiz;Yoga,Softbol,Atletismo;Boxeo
+447;Andrés Cruz;Yoga;Hockey
+352;Natalia Pardo;Baloncesto,Rugby;Judo
+616;Mariana Ramírez;Ultimate;Bádminton
+919;Mateo Ramírez;Ajedrez,Ultimate;Esgrima
+411;Tomás Rojas;Rugby,Patinaje,Boxeo;Montañismo
+133;Carlos Medina;Triatlón,Béisbol,Tenis de mesa;Montañismo,Baloncesto
+845;Sebastián Moreno;Karate,Tenis de mesa;Squash,Escalada
+188;Valentina Torres;Softbol,Patinaje,Gimnasia;Boxeo
+11;Daniel Silva;Taekwondo,Ciclismo;Bádminton
+432;Juliana Romero;Judo,Ciclismo,Béisbol;Squash
+988;Ana Ramírez;Ultimate,Voleibol;Gimnasia,Boxeo
+380;Juliana Peña;Fútbol,Atletismo,Escalada;Bádminton
+61;Mateo Mejía;Lucha,Boxeo,Bádminton;Karate
+170;Natalia Herrera;Yoga,Atletismo,Boxeo;Rugby
+934;Daniela Jiménez;Patinaje,Béisbol;Montañismo
+567;Tomás Salazar;Ciclismo,Judo,Boxeo;Natación
+812;Valentina Medina;Squash,Karate;Ajedrez
+671;Tomás Mejía;Judo,Pesas;Esgrima
+717;Felipe Mejía;Gimnasia,Baloncesto,Hockey;Boxeo
+604;Valentina Jiménez;Ciclismo,Tenis de mesa;Triatlón
+569;Nicolás Herrera;Lucha;Gimnasia,Yoga
+496;Marta Herrera;Triatlón,Tenis de mesa,Esgrima;Tenis
+400;Laura Moreno;Voleibol,Balonmano,Tenis de mesa;Pesas
+397;Julián León;Judo;Bádminton
+695;Diego Gómez;Squash;Ciclismo,Rugby
+130;Ana Mejía;Judo,Bádminton;Karate
+505;Daniel Castro;Squash;Softbol,Béisbol
+137;Julián Rincón;Ciclismo,Gimnasia;Rugby,Taekwondo
+486;Mariana Medina;Patinaje,Squash,Bádminton;Pesas
+979;Santiago Castillo;Bádminton,Karate,Triatlón;Tenis de mesa
+906;Gabriela Gómez;Hockey,Fútbol;Boxeo
+556;Laura Ospina;Escalada,Yoga;Esgrima,Voleibol
+347;Mateo Jiménez;Judo,Pesas;Béisbol
+902;Mariana Rojas;Voleibol;Ultimate
+647;Nicolás Castro;Rugby,Gimnasia;Boxeo,Pesas
+251;Santiago Suárez;Voleibol,Pesas;Tenis
+83;Andrés Castro;Triatlón,Softbol,Béisbol;Esgrima,Yoga
+929;Diego Gómez;Gimnasia;Fútbol
+151;Tomás Vargas;Tenis,Triatlón;Tenis de mesa,Boxeo
+789;Mateo Medina;Pesas,Judo,Tenis de mesa;Balonmano,Boxeo
+53;Luis Cárdenas;Balonmano,Ciclismo;Tenis de mesa,Judo
+234;Ana Torres;Atletismo,Tenis,Squash;Hockey,Baloncesto
+215;Julián Peña;Fútbol,Yoga;Tenis de mesa
+186;Sofía León;Lucha,Béisbol;Bádminton,Judo
+747;Diego Rincón;Boxeo,Tenis;Pesas,Yoga
+949;Sebastián Ortiz;Ciclismo;Boxeo,Taekwondo
+516;Gabriela León;Ajedrez,Boxeo,Softbol;Esgrima,Squash
+881;Nicolás Castro;Baloncesto;Bádminton,Triatlón
+152;Gabriela Romero;Softbol,Bádminton,Pesas;Natación,Esgrima
+474;Valentina Ramírez;Montañismo,Tenis de mesa;Ajedrez,Triatlón
+769;Felipe Jiménez;Ajedrez,Montañismo,Pesas;Patinaje,Triatlón
+974;Paula Mejía;Voleibol;Fútbol,Taekwondo
+369;Andrés Castillo;Voleibol;Ajedrez,Tenis de mesa
+355;Santiago Cruz;Softbol,Esgrima,Triatlón;Atletismo
+933;Nicolás Castillo;Squash,Natación,Judo;Yoga
+781;Luis Romero;Pesas;Esgrima,Tenis
+665;Felipe Vargas;Judo;Hockey
+392;Marta Castillo;Pesas,Fútbol;Rugby
+471;Carlos Salazar;Ajedrez;Bádminton,Atletismo
+183;Luis Rincón;Béisbol,Squash,Pesas;Taekwondo
+381;Santiago Herrera;Boxeo,Lucha;Escalada,Judo
+804;Daniela Ramírez;Triatlón;Yoga,Ciclismo
+181;Samuel Gómez;Taekwondo,Ultimate;Softbol
+578;Valentina Medina;Triatlón,Judo,Esgrima;Softbol,Béisbol
+134;Sofía Ospina;Montañismo;Karate,Voleibol
+473;Andrés Herrera;Squash;Ultimate,Tenis de mesa
+926;Juliana Ortiz;Fútbol;Bádminton
+561;Felipe Ruiz;Bádminton,Boxeo;Fútbol,Judo
+791;Daniel Castillo;Gimnasia;Rugby,Atletismo
+714;Paula Rojas;Natación;Ciclismo
+409;Diego Romero;Boxeo,Béisbol;Esgrima,Tenis de mesa
+857;Samuel Ortiz;Tenis de mesa;Triatlón
+903;Diego Ortiz;Béisbol;Taekwondo,Voleibol
+125;Tomás Ramírez;Voleibol,Escalada;Ajedrez
+293;Julián Ortiz;Béisbol,Judo,Escalada;Yoga
+123;Diego Peña;Yoga,Bádminton,Escalada;Softbol,Patinaje
+987;Samuel Moreno;Triatlón,Esgrima;Tenis de mesa,Boxeo
+443;Luis León;Voleibol,Judo;Ultimate
+379;Felipe Salazar;Patinaje;Esgrima,Hockey
+640;Juliana Cárdenas;Gimnasia;Ajedrez
+50;Daniela Torres;Balonmano,Boxeo,Patinaje;Judo
+891;Julián Moreno;Voleibol,Balonmano,Esgrima;Atletismo
+610;Paula Torres;Bádminton,Voleibol,Ajedrez;Montañismo,Ciclismo
+162;Valentina Ruiz;Karate;Lucha,Yoga
+699;Nicolás Castillo;Softbol,Rugby,Tenis de mesa;Ajedrez
+391;Luis Ospina;Squash,Rugby;Natación,Atletismo
+796;Juliana León;Judo;Gimnasia
+295;Mateo Mejía;Gimnasia;Karate
+219;Daniel Díaz;Rugby;Natación,Atletismo
+248;Natalia Castro;Balonmano;Esgrima,Rugby
+423;Julián Moreno;Judo;Gimnasia
+632;Camila Pardo;Voleibol;Escalada
+250;Juliana Gómez;Squash,Fútbol,Voleibol;Lucha
+943;Julián Cárdenas;Ajedrez,Béisbol,Karate;Tenis
+198;Juliana Romero;Triatlón,Voleibol;Squash,Baloncesto
+582;Laura Rincón;Tenis,Baloncesto,Ajedrez;Hockey
+422;Valentina Torres;Béisbol,Baloncesto;Balonmano,Squash
+851;Diego Cárdenas;Softbol,Ciclismo,Escalada;Esgrima,Squash
+842;Laura León;Ciclismo,Rugby,Squash;Gimnasia,Montañismo
+211;Carlos Torres;Squash;Voleibol
+954;Mariana Medina;Tenis de mesa,Esgrima;Hockey
+136;Valentina Jiménez;Montañismo,Yoga,Natación;Judo
+494;Ana Salazar;Ajedrez,Ciclismo;Rugby
+387;Nicolás Silva;Baloncesto,Natación,Karate;Fútbol,Yoga
+737;Mateo Rojas;Ultimate;Judo,Gimnasia
+990;Marta Díaz;Tenis de mesa;Taekwondo,Hockey
+924;Natalia Silva;Gimnasia;Ultimate
+359;Tomás Ramírez;Béisbol,Softbol,Patinaje;Voleibol,Ciclismo
+833;Luis Gómez;Atletismo,Bádminton;Balonmano
+100;Gabriela Peña;Esgrima,Voleibol,Triatlón;Lucha
+771;Santiago Quintero;Natación,Ultimate,Bádminton;Ajedrez
+206;Daniela Medina;Rugby;Judo,Montañismo
+984;Gabriela León;Ciclismo,Triatlón,Bádminton;Escalada,Patinaje
+727;Samuel León;Boxeo,Softbol;Lucha,Natación
+315;Carlos Rojas;Montañismo,Squash;Atletismo
+999;Daniel Suárez;Taekwondo;Béisbol,Atletismo
+128;Daniela Vargas;Lucha,Rugby;Squash
+302;Juliana Rincón;Ultimate,Triatlón,Bádminton;Baloncesto
+110;Valentina Medina;Lucha,Bádminton;Natación,Boxeo
+718;Juliana Gómez;Judo;Tenis de mesa,Karate
+613;Felipe Salazar;Squash,Voleibol;Baloncesto,Natación
+636;Paula Salazar;Triatlón,Baloncesto,Balonmano;Bádminton,Softbol
+939;Carlos Salazar;Béisbol;Lucha,Ajedrez
+225;Santiago Castro;Escalada,Pesas;Natación,Fútbol
+799;Diego Moreno;Boxeo,Bádminton,Voleibol;Natación
+63;Daniel Suárez;Baloncesto,Tenis de mesa,Patinaje;Atletismo
+867;Mateo Torres;Baloncesto,Atletismo;Fútbol
+961;Samuel León;Karate;Bádminton
+489;Tomás Jiménez;Atletismo;Tenis
+144;Natalia Cruz;Balonmano;Ultimate,Tenis
+17;Santiago Suárez;Balonmano;Squash
+513;Diego Rincón;Tenis,Gimnasia;Tenis de mesa,Balonmano
+41;Felipe Medina;Triatlón;Rugby
+362;Daniela Vargas;Escalada;Taekwondo
+554;Camila Suárez;Squash;Boxeo
+5;Andrés Herrera;Montañismo,Béisbol;Softbol
+182;Ana Jiménez;Balonmano;Lucha
+300;Natalia Castillo;Judo,Balonmano;Fútbol
+622;Daniela Rojas;Gimnasia,Esgrima;Judo,Escalada
+763;Mateo Mejía;Hockey,Lucha;Judo,Ultimate
+487;Diego Ospina;Balonmano;Pesas
+167;Daniel Cruz;Atletismo,Triatlón;Balonmano
+311;Samuel Peña;Voleibol,Natación,Baloncesto;Montañismo,Ciclismo
+723;Tomás Jiménez;Bádminton;Rugby,Lucha
+481;Sebastián Ortiz;Hockey,Pesas,Montañismo;Tenis,Boxeo
+694;Mariana Mejía;Squash,Pesas;Esgrima
+14;Natalia Castro;Boxeo,Ciclismo,Bádminton;Escalada
+917;Julián Peña;Montañismo,Escalada,Boxeo;Ultimate,Ciclismo
+30;Sofía Cárdenas;Balonmano,Boxeo,Karate;Taekwondo,Béisbol
+823;Santiago Cruz;Rugby;Balonmano,Lucha
+351;Sebastián León;Escalada;Ciclismo
+998;Laura Gómez;Tenis de mesa,Bádminton,Triatlón;Hockey
+680;Sofía Moreno;Rugby,Patinaje,Esgrima;Fútbol
+667;Santiago Silva;Béisbol,Tenis,Lucha;Yoga,Pesas
+978;Juliana Ospina;Esgrima;Judo
+532;Paula Medina;Voleibol;Boxeo
+586;Natalia Pardo;Montañismo,Tenis de mesa,Natación;Fútbol
+189;Julián Moreno;Tenis;Baloncesto,Fútbol
+377;Sebastián Moreno;Tenis de mesa;Patinaje,Lucha
+744;Juliana Ospina;Squash;Natación,Gimnasia
+765;Daniel Suárez;Pesas;Tenis
+942;Valentina Ramírez;Voleibol,Escalada;Montañismo,Rugby
+308;Gabriela Moreno;Boxeo,Ajedrez,Squash;Karate,Patinaje
+589;Santiago Cruz;Lucha,Ultimate,Rugby;Natación
+344;Valentina Medina;Atletismo,Softbol;Judo
+120;Juliana Moreno;Atletismo,Judo,Fútbol;Pesas,Balonmano
+1000;Paula Medina;Tenis,Lucha,Atletismo;Pesas,Baloncesto
+528;Camila Castro;Softbol,Rugby;Atletismo,Voleibol
+277;Santiago Castillo;Balonmano;Triatlón
+581;Mateo Jiménez;Ajedrez,Triatlón;Squash,Patinaje
+509;Felipe Medina;Ciclismo,Yoga,Rugby;Bádminton
+501;Julián Romero;Judo,Lucha;Rugby
+944;Camila Díaz;Béisbol,Fútbol;Boxeo
+214;Valentina Salazar;Fútbol,Ultimate,Triatlón;Voleibol,Yoga
+866;Camila Pardo;Esgrima,Baloncesto;Squash,Escalada
+195;Sebastián Cárdenas;Ciclismo,Escalada,Karate;Boxeo
+808;Marta Castro;Escalada,Karate;Lucha,Triatlón
+911;Luis León;Squash,Béisbol;Voleibol
+854;Gabriela Romero;Voleibol,Yoga;Softbol,Balonmano
+438;Gabriela Gómez;Hockey,Escalada,Ajedrez;Tenis de mesa,Ciclismo
+131;Luis Gómez;Patinaje;Judo,Fútbol
+103;Samuel Cárdenas;Ciclismo,Squash,Voleibol;Fútbol
+602;Sofía Ospina;Ajedrez,Yoga;Boxeo,Taekwondo
+127;Nicolás Díaz;Triatlón,Esgrima;Karate
+511;Santiago Castillo;Softbol,Béisbol,Tenis de mesa;Lucha,Baloncesto
+36;Laura Ortiz;Hockey,Béisbol;Ajedrez
+560;Natalia Quintero;Bádminton,Lucha;Atletismo
+625;Luis Ospina;Squash,Boxeo,Ultimate;Natación,Balonmano
+303;Santiago Quintero;Atletismo;Ultimate,Taekwondo
+165;Mateo Torres;Ciclismo,Squash,Rugby;Patinaje,Karate
+80;Marta Silva;Fútbol;Ciclismo
+464;Gabriela Ospina;Pesas,Hockey,Tenis;Fútbol
+268;Camila Silva;Triatlón,Ajedrez,Karate;Natación
+173;Santiago Díaz;Hockey,Ultimate;Judo
+619;Tomás Vargas;Ajedrez;Karate,Yoga
+772;Mariana Ruiz;Karate;Judo,Esgrima
+7;Julián Cárdenas;Atletismo;Triatlón
+713;Daniel Silva;Yoga;Hockey
+555;Mateo Medina;Balonmano;Ajedrez
+383;Diego Cárdenas;Tenis,Balonmano;Tenis de mesa
+962;Ana Salazar;Bádminton,Béisbol;Baloncesto,Ciclismo
+1;Luis Moreno;Montañismo;Yoga
+150;Isabella Díaz;Softbol,Taekwondo,Karate;Voleibol
+205;Nicolás Suárez;Esgrima,Softbol;Triatlón,Balonmano
+309;Nicolás Cruz;Ultimate,Fútbol,Lucha;Yoga,Baloncesto
+597;Samuel Romero;Atletismo,Tenis de mesa;Taekwondo,Patinaje
+989;Luis Cárdenas;Tenis de mesa;Atletismo,Béisbol
+776;Gabriela Moreno;Yoga,Ultimate;Balonmano,Patinaje
+342;Sofía Gómez;Taekwondo,Ultimate;Boxeo,Pesas
+837;Andrés Castillo;Natación,Rugby,Fútbol;Ciclismo,Bádminton
+258;Daniela Ruiz;Ajedrez;Triatlón,Pesas
+105;Luis Ortiz;Lucha;Montañismo,Softbol
+146;Juliana Peña;Taekwondo,Fútbol,Hockey;Balonmano
+550;Sofía Ortiz;Lucha;Softbol
+620;Gabriela Romero;Judo,Natación,Baloncesto;Pesas
+682;Valentina Salazar;Pesas,Karate;Ultimate
+135;Andrés Castillo;Tenis,Fútbol,Esgrima;Bádminton,Rugby
+750;Gabriela León;Tenis;Natación,Pesas
+269;Mateo Rojas;Voleibol,Escalada,Yoga;Hockey,Natación
+22;Gabriela Rincón;Gimnasia;Baloncesto,Ultimate
+48;Gabriela León;Ciclismo,Ultimate;Esgrima
+923;Sebastián Romero;Ciclismo;Fútbol,Yoga
+21;Tomás Jiménez;Yoga,Montañismo,Squash;Gimnasia,Boxeo
+721;Diego Ospina;Patinaje,Squash,Rugby;Béisbol
+312;Ana Vargas;Balonmano;Tenis de mesa
+753;Samuel Moreno;Baloncesto,Taekwondo;Tenis,Softbol
+751;Nicolás Pardo;Tenis de mesa;Montañismo,Ciclismo
+412;Gabriela Ortiz;Bádminton;Triatlón
+426;Laura Peña;Squash,Escalada;Montañismo
+402;Paula Salazar;Boxeo;Tenis,Ajedrez
+590;Mariana Salazar;Montañismo;Ultimate
+313;Luis Romero;Bádminton,Voleibol;Judo,Lucha
+263;Carlos Ramírez;Voleibol;Esgrima
+526;Valentina Rojas;Tenis de mesa;Boxeo,Fútbol
+436;Isabella Castro;Taekwondo,Baloncesto,Patinaje;Yoga
+626;Marta Castillo;Judo,Escalada,Béisbol;Patinaje
+618;Isabella Díaz;Triatlón,Montañismo;Bádminton,Atletismo
+460;Mariana Mejía;Escalada,Taekwondo;Karate
+462;Isabella Suárez;Montañismo,Baloncesto,Squash;Hockey
+207;Samuel Ospina;Boxeo,Voleibol;Triatlón
+155;Samuel Ortiz;Montañismo,Lucha;Fútbol
+777;Nicolás Cruz;Montañismo;Bádminton,Rugby
+190;Camila Cruz;Esgrima,Hockey,Gimnasia;Taekwondo
+298;Paula Medina;Ciclismo,Triatlón;Lucha
+424;Camila Cruz;Pesas,Hockey;Boxeo
+951;Felipe Mejía;Tenis de mesa,Ciclismo,Balonmano;Boxeo
+815;Mateo Jiménez;Karate;Ultimate
+562;Juliana León;Yoga,Ultimate,Balonmano;Natación
+416;Ana Jiménez;Escalada;Montañismo
+761;Julián Ortiz;Triatlón,Tenis,Atletismo;Yoga
+788;Camila Suárez;Softbol,Atletismo,Taekwondo;Ajedrez,Ultimate
+841;Mateo Ruiz;Triatlón,Natación,Taekwondo;Ciclismo,Balonmano
+217;Mateo Ramírez;Tenis;Ultimate
+477;Mateo Vargas;Balonmano;Natación,Montañismo
+434;Mariana Rojas;Escalada;Balonmano
+967;Andrés Díaz;Bádminton,Fútbol;Karate
+551;Andrés Castro;Voleibol,Karate;Lucha,Esgrima
+39;Sebastián Gómez;Montañismo;Baloncesto
+223;Felipe Rojas;Natación,Karate,Ajedrez;Voleibol,Yoga
+27;Luis Peña;Baloncesto,Squash,Pesas;Rugby,Karate
+637;Sebastián Peña;Esgrima,Judo;Rugby
+157;Luis Ospina;Voleibol,Tenis de mesa;Taekwondo,Judo
+592;Isabella Herrera;Yoga,Escalada,Ajedrez;Atletismo
+192;Laura Peña;Ciclismo,Taekwondo;Pesas,Boxeo
+689;Sebastián Romero;Lucha;Béisbol,Bádminton
+821;Felipe Torres;Voleibol,Hockey,Softbol;Tenis de mesa,Balonmano
+935;Samuel Rincón;Karate,Triatlón;Fútbol,Baloncesto
+795;Felipe Ruiz;Natación,Esgrima;Gimnasia
+85;Julián Gómez;Ultimate,Rugby;Montañismo,Squash
+757;Carlos Vargas;Triatlón;Esgrima
+470;Marta Cruz;Baloncesto,Montañismo,Béisbol;Gimnasia,Softbol
+629;Andrés Quintero;Ciclismo;Fútbol
+787;Julián Gómez;Triatlón,Escalada,Ultimate;Softbol,Atletismo
+963;Luis Peña;Esgrima,Voleibol;Taekwondo
+650;Ana Jiménez;Softbol;Judo
+32;Valentina Vargas;Pesas;Voleibol
+325;Sebastián Rincón;Tenis de mesa,Karate,Lucha;Voleibol
+921;Daniel Díaz;Voleibol;Lucha
+752;Daniela Torres;Rugby,Béisbol,Escalada;Triatlón,Lucha
+204;Gabriela Gómez;Tenis,Pesas,Tenis de mesa;Atletismo,Béisbol
+193;Daniel Herrera;Taekwondo;Esgrima
+196;Natalia Díaz;Ciclismo,Yoga;Ajedrez
+20;Isabella Castillo;Atletismo,Fútbol;Softbol
+59;Julián Ortiz;Voleibol,Judo;Tenis de mesa
+58;Valentina Rojas;Gimnasia,Béisbol;Taekwondo,Patinaje
+774;Isabella Pardo;Squash;Bádminton
+35;Mateo Rojas;Tenis,Ciclismo;Atletismo,Ajedrez
+24;Daniela Ruiz;Triatlón;Pesas,Hockey
+853;Tomás Vargas;Atletismo,Triatlón,Rugby;Ciclismo,Baloncesto
+230;Gabriela Ospina;Natación;Pesas
+18;Mariana Medina;Rugby,Taekwondo;Voleibol
+404;Natalia Herrera;Rugby;Gimnasia,Escalada
+598;Ana Mejía;Esgrima,Voleibol,Hockey;Tenis,Ajedrez
+306;Isabella Pardo;Esgrima,Karate,Boxeo;Tenis
+937;Luis Moreno;Ajedrez,Béisbol;Lucha
+326;Natalia Quintero;Boxeo,Bádminton;Fútbol,Patinaje
+318;Valentina Mejía;Tenis;Montañismo
+389;Samuel Ortiz;Baloncesto;Bádminton,Esgrima
+916;Valentina Salazar;Patinaje;Rugby,Lucha
+469;Luis Moreno;Hockey,Escalada,Taekwondo;Tenis
+858;Ana Medina;Ultimate;Tenis,Softbol
+957;Tomás Jiménez;Esgrima,Karate;Atletismo,Lucha
+977;Felipe Medina;Taekwondo,Rugby,Ajedrez;Béisbol,Triatlón
+656;Valentina Torres;Squash;Judo,Atletismo
+893;Mateo Salazar;Softbol,Tenis de mesa;Hockey,Rugby
+184;Marta Quintero;Softbol,Triatlón,Natación;Hockey,Judo
+287;Luis Cárdenas;Hockey,Tenis de mesa,Baloncesto;Escalada,Montañismo
+834;Marta Suárez;Tenis de mesa,Softbol,Triatlón;Tenis,Atletismo
+973;Daniel Castro;Hockey,Bádminton;Balonmano,Taekwondo
+645;Tomás Rojas;Ultimate,Esgrima;Karate,Natación
+255;Tomás Jiménez;Taekwondo;Montañismo,Triatlón
+76;Daniela Salazar;Karate,Judo,Bádminton;Hockey
+707;Andrés Herrera;Triatlón;Gimnasia,Ciclismo
+236;Marta Cruz;Taekwondo,Baloncesto,Escalada;Ciclismo
+106;Marta Castro;Escalada;Gimnasia,Tenis de mesa
+111;Julián Ospina;Escalada;Ciclismo,Squash
+31;Andrés Díaz;Judo,Gimnasia;Ajedrez,Béisbol
+728;Ana Salazar;Montañismo,Triatlón;Tenis de mesa,Esgrima
+601;Carlos Medina;Pesas;Rugby,Balonmano
+253;Diego Ospina;Ultimate,Ciclismo,Natación;Karate
+898;Natalia Díaz;Judo,Ajedrez;Voleibol
+56;Sofía Romero;Escalada,Atletismo,Esgrima;Squash,Montañismo
+365;Luis Gómez;Karate,Judo,Ultimate;Escalada
+818;Paula Ruiz;Ultimate,Fútbol,Softbol;Triatlón
+334;Gabriela Peña;Lucha;Ajedrez,Balonmano
+249;Felipe Mejía;Ultimate,Judo,Yoga;Tenis de mesa
+3;Carlos Salazar;Gimnasia;Hockey
+734;Valentina Vargas;Yoga,Bádminton,Rugby;Esgrima
+378;Natalia Cruz;Rugby,Esgrima,Ciclismo;Judo,Baloncesto
+273;Sebastián Gómez;Voleibol;Ajedrez
+960;Daniela Ruiz;Lucha,Boxeo;Atletismo
+806;Ana Rojas;Esgrima;Montañismo
+642;Mariana Vargas;Karate;Balonmano
+865;Julián León;Karate,Ultimate;Yoga,Triatlón
+764;Laura Gómez;Ajedrez,Escalada;Ultimate,Karate
+297;Daniel Suárez;Baloncesto;Balonmano
+368;Sofía Ospina;Squash,Ciclismo,Taekwondo;Pesas
+466;Daniela Jiménez;Natación,Béisbol;Patinaje,Softbol
+878;Isabella Silva;Esgrima;Tenis
+920;Laura Cárdenas;Lucha,Atletismo;Squash,Boxeo
+415;Samuel Gómez;Patinaje;Triatlón,Yoga
+863;Andrés Quintero;Yoga;Taekwondo,Ciclismo
+976;Natalia Suárez;Fútbol,Tenis;Gimnasia,Boxeo
+574;Marta Castro;Tenis de mesa;Hockey
+630;Valentina Ruiz;Balonmano,Rugby;Yoga,Softbol
+931;Tomás Medina;Tenis de mesa;Fútbol
+79;Luis Romero;Bádminton,Judo;Baloncesto
+868;Laura Moreno;Tenis,Natación,Taekwondo;Gimnasia,Baloncesto
+843;Daniel Pardo;Yoga,Esgrima,Tenis de mesa;Baloncesto,Patinaje
+733;Andrés Díaz;Karate,Gimnasia;Hockey,Judo
+177;Tomás Rojas;Karate;Taekwondo,Triatlón
+572;Ana Rojas;Montañismo,Ajedrez,Pesas;Voleibol
+760;Valentina Rojas;Softbol,Baloncesto,Squash;Ajedrez
+187;Andrés Pardo;Yoga;Ciclismo
+907;Nicolás Suárez;Bádminton;Montañismo
+793;Sebastián Rincón;Ultimate,Pesas;Judo
+118;Natalia Pardo;Voleibol,Pesas,Squash;Yoga
+534;Natalia Castillo;Yoga,Ajedrez,Lucha;Balonmano
+879;Tomás Rojas;Escalada,Boxeo;Judo,Squash
+348;Laura Rincón;Yoga,Baloncesto;Softbol,Judo
+8;Camila Díaz;Ultimate,Tenis;Voleibol
+476;Camila Díaz;Karate,Ciclismo,Squash;Rugby,Voleibol
+278;Mariana Jiménez;Balonmano,Ajedrez,Squash;Softbol,Yoga
+518;Daniela Torres;Béisbol,Lucha;Karate,Montañismo
+674;Daniela Medina;Tenis,Triatlón,Hockey;Natación,Atletismo
+768;Natalia Castillo;Karate;Fútbol
+346;Camila Castillo;Judo;Montañismo,Boxeo
+826;Isabella Herrera;Gimnasia,Ultimate;Pesas
+790;Laura Ospina;Fútbol,Rugby;Tenis de mesa,Bádminton
+715;Sebastián Ortiz;Fútbol;Tenis,Ultimate
+286;Ana Ramírez;Taekwondo;Squash
+605;Julián Rincón;Karate;Ultimate
+68;Juliana Rincón;Esgrima,Boxeo;Ciclismo
+580;Camila Castillo;Karate,Montañismo,Pesas;Natación,Esgrima
+37;Daniel Castro;Ajedrez,Montañismo,Bádminton;Atletismo
+925;Felipe Rojas;Tenis de mesa;Atletismo
+912;Marta Pardo;Montañismo,Atletismo,Hockey;Judo
+132;Marta Suárez;Atletismo,Judo;Lucha
+498;Sofía Cárdenas;Taekwondo;Ultimate,Hockey
+408;Mariana Vargas;Hockey;Patinaje
+465;Nicolás Castillo;Tenis;Triatlón
+504;Laura Ortiz;Taekwondo,Esgrima,Judo;Karate,Hockey
+270;Laura Ortiz;Ultimate,Béisbol,Boxeo;Esgrima,Squash
+778;Daniela Salazar;Patinaje,Ciclismo;Montañismo
+901;Santiago Silva;Atletismo,Ultimate;Fútbol
+160;Sofía Rincón;Ultimate;Softbol,Balonmano
+199;Santiago Silva;Boxeo,Tenis,Pesas;Esgrima
+220;Paula Vargas;Squash,Baloncesto;Béisbol,Atletismo
+997;Mateo Mejía;Voleibol;Baloncesto,Boxeo
+669;Diego Ortiz;Escalada,Fútbol;Ciclismo
+876;Mariana Vargas;Béisbol;Pesas
+115;Daniel Quintero;Yoga,Ultimate,Escalada;Balonmano
+452;Laura Cárdenas;Boxeo;Ultimate,Triatlón
+10;Laura Romero;Softbol;Triatlón,Gimnasia
+240;Valentina Ramírez;Rugby;Ultimate
+54;Marta Díaz;Softbol,Boxeo,Voleibol;Ciclismo
+349;Daniel Quintero;Judo;Tenis de mesa
+229;Tomás Medina;Hockey,Softbol,Ultimate;Fútbol,Pesas
+119;Felipe Torres;Baloncesto;Boxeo,Rugby
+216;Camila Herrera;Atletismo,Patinaje;Natación
+38;Paula Mejía;Pesas,Béisbol;Karate,Softbol
+535;Felipe Jiménez;Atletismo;Triatlón,Esgrima
+33;Julián Romero;Voleibol;Gimnasia,Yoga
+780;Ana Vargas;Montañismo,Yoga;Voleibol
+755;Luis Cárdenas;Taekwondo,Judo,Patinaje;Montañismo
+835;Carlos Medina;Gimnasia;Lucha
+888;Sofía León;Ultimate,Gimnasia,Baloncesto;Voleibol
+696;Isabella Suárez;Escalada,Yoga;Lucha
+414;Daniela Mejía;Triatlón;Patinaje,Rugby
+16;Juliana Gómez;Lucha;Balonmano,Ultimate
+827;Tomás Ramírez;Ajedrez,Patinaje,Béisbol;Boxeo,Bádminton
+971;Mateo Rojas;Pesas,Ultimate;Escalada
+785;Andrés Castro;Patinaje,Tenis;Balonmano,Ciclismo
+663;Sebastián Cárdenas;Tenis,Natación;Taekwondo
+241;Julián Cárdenas;Karate;Softbol
+175;Diego Romero;Béisbol;Fútbol
+514;Isabella Quintero;Baloncesto;Softbol
+807;Luis Ortiz;Rugby,Bádminton;Hockey,Montañismo
+129;Samuel Romero;Natación;Ultimate,Atletismo
+536;Juliana Rincón;Gimnasia;Softbol,Judo
+458;Juliana Ortiz;Escalada;Rugby,Squash
+624;Ana Medina;Squash;Tenis
+382;Mariana Ramírez;Ajedrez;Lucha,Yoga
+899;Felipe Vargas;Patinaje,Béisbol,Ajedrez;Rugby
+628;Sofía Rincón;Yoga;Gimnasia
+958;Gabriela Rincón;Esgrima;Triatlón,Pesas
+485;Santiago Suárez;Triatlón;Balonmano
+932;Gabriela Ospina;Bádminton;Voleibol
+82;Sofía Ortiz;Yoga,Squash,Natación;Bádminton,Fútbol
+894;Laura Peña;Balonmano,Escalada,Pesas;Atletismo
+482;Natalia Castro;Tenis de mesa,Boxeo,Squash;Hockey,Bádminton
+541;Tomás Torres;Natación;Hockey
+341;Carlos Mejía;Gimnasia,Baloncesto;Karate,Ajedrez
+702;Ana Torres;Escalada,Ajedrez,Softbol;Atletismo
+719;Santiago Suárez;Hockey;Natación
+870;Paula Salazar;Rugby;Montañismo,Patinaje
+652;Marta Quintero;Tenis,Rugby;Ciclismo,Gimnasia
+301;Felipe Jiménez;Béisbol,Bádminton,Balonmano;Karate,Patinaje
+172;Juliana Cárdenas;Rugby,Bádminton,Softbol;Voleibol
+209;Luis León;Ciclismo,Fútbol;Montañismo,Triatlón
+522;Marta Díaz;Fútbol,Softbol;Rugby,Esgrima
+644;Isabella Silva;Ultimate,Softbol,Pesas;Béisbol
+659;Mateo Salazar;Escalada;Béisbol,Atletismo
+94;Juliana León;Escalada;Tenis,Natación
+200;Mariana Rojas;Natación,Ultimate;Squash
+950;Natalia Castro;Squash,Montañismo;Gimnasia
+224;Juliana Ortiz;Béisbol;Pesas,Rugby
+70;Mariana Ruiz;Judo,Hockey,Voleibol;Ciclismo
+884;Ana Jiménez;Judo;Balonmano
+654;Sofía León;Voleibol;Montañismo,Ultimate
+456;Natalia Silva;Softbol,Pesas,Tenis;Béisbol,Yoga
+762;Camila Castro;Tenis;Taekwondo,Boxeo
+339;Luis Ortiz;Tenis;Esgrima
+288;Marta Díaz;Fútbol,Tenis de mesa;Escalada
+74;Gabriela Moreno;Taekwondo,Natación,Pesas;Bádminton
+280;Isabella Quintero;Patinaje;Tenis,Yoga
+142;Paula Torres;Pesas,Esgrima,Judo;Lucha
+492;Daniela Ruiz;Natación,Gimnasia,Softbol;Ajedrez
+95;Santiago Pardo;Ciclismo,Béisbol;Karate
+540;Isabella Pardo;Tenis de mesa,Escalada,Hockey;Tenis
+585;Sebastián León;Squash,Pesas,Taekwondo;Escalada,Tenis de mesa
+413;Nicolás Castro;Escalada,Karate,Gimnasia;Boxeo
+245;Daniel Silva;Bádminton,Esgrima,Judo;Pesas,Béisbol
+729;Luis Peña;Ciclismo,Balonmano,Softbol;Karate
+658;Camila Cruz;Softbol,Escalada;Balonmano,Pesas
+441;Samuel Ospina;Judo;Montañismo,Esgrima
+697;Tomás Medina;Triatlón,Balonmano,Ultimate;Tenis,Esgrima
+828;Gabriela Cárdenas;Atletismo,Squash,Pesas;Gimnasia
+705;Carlos Salazar;Voleibol;Baloncesto,Yoga
+4;Sofía Peña;Karate;Rugby
+108;Sofía Gómez;Balonmano,Voleibol;Ultimate
+959;Nicolás Quintero;Lucha;Boxeo
+687;Daniel Díaz;Voleibol;Ajedrez
+877;Diego Romero;Softbol,Judo;Karate
+661;Daniel Herrera;Atletismo,Patinaje;Yoga,Béisbol
+331;Diego Moreno;Baloncesto;Montañismo
+23;Nicolás Quintero;Baloncesto;Tenis
+316;Sofía Ortiz;Judo;Lucha,Atletismo
+252;Mariana Medina;Ultimate,Judo;Balonmano
+668;Mariana Rojas;Taekwondo,Balonmano;Boxeo,Hockey
+109;Andrés Suárez;Yoga,Esgrima;Ciclismo,Karate
+617;Diego Cárdenas;Baloncesto;Hockey
+606;Camila Quintero;Tenis,Squash;Lucha,Balonmano
+237;Carlos Salazar;Karate,Escalada,Taekwondo;Patinaje
+275;Felipe Medina;Fútbol,Ultimate;Rugby,Ciclismo
+244;Laura Romero;Béisbol;Balonmano
+588;Juliana Moreno;Pesas;Natación
+437;Tomás Mejía;Taekwondo;Softbol,Judo
+154;Daniela Rojas;Judo;Hockey,Rugby
+428;Paula Ramírez;Tenis,Karate,Ajedrez;Taekwondo,Natación
+322;Laura Ospina;Balonmano,Voleibol;Escalada
+403;Sebastián Peña;Voleibol;Balonmano,Escalada
+666;Juliana Romero;Karate;Montañismo
+98;Isabella Cruz;Karate,Pesas;Bádminton
+849;Santiago Herrera;Softbol,Yoga,Karate;Bádminton
+712;Laura Romero;Hockey,Escalada;Triatlón,Balonmano
+233;Samuel Rincón;Esgrima;Yoga,Rugby
+686;Laura Cárdenas;Natación;Judo,Triatlón
+319;Julián Gómez;Pesas,Tenis,Ultimate;Triatlón
+566;Isabella Cruz;Lucha;Tenis de mesa,Bádminton
+996;Camila Castro;Voleibol,Balonmano,Fútbol;Hockey,Escalada
+956;Isabella Castillo;Karate,Tenis de mesa;Baloncesto
+711;Mateo Vargas;Rugby,Triatlón,Fútbol;Patinaje
+235;Luis Moreno;Rugby,Triatlón,Yoga;Gimnasia,Ciclismo
+886;Marta Quintero;Softbol,Natación;Yoga
+655;Andrés Pardo;Béisbol,Squash,Bádminton;Escalada,Balonmano
+871;Sebastián Peña;Montañismo,Fútbol;Bádminton
+568;Gabriela Peña;Taekwondo,Ciclismo,Pesas;Natación,Tenis de mesa
+410;Isabella Silva;Natación,Atletismo,Softbol;Ultimate
+608;Laura León;Atletismo,Lucha;Patinaje,Hockey
+722;Isabella Castillo;Ultimate,Atletismo,Montañismo;Gimnasia,Karate
+292;Valentina Rojas;Karate,Montañismo;Voleibol,Judo
+191;Mateo Salazar;Baloncesto;Boxeo,Gimnasia
+653;Carlos Ruiz;Taekwondo,Atletismo,Ajedrez;Squash,Yoga
+145;Felipe Salazar;Béisbol;Voleibol
+672;Gabriela Gómez;Lucha;Gimnasia
+299;Sebastián Ospina;Taekwondo,Boxeo,Tenis de mesa;Bádminton,Fútbol
+792;Paula Jiménez;Béisbol,Fútbol;Gimnasia
+484;Juliana Gómez;Bádminton;Rugby
+156;Ana Medina;Bádminton,Ciclismo,Judo;Hockey,Esgrima
+430;Natalia Díaz;Tenis;Patinaje,Pesas
+164;Camila Pardo;Fútbol;Yoga,Boxeo
+2;Marta Cruz;Voleibol;Karate,Hockey
+276;Juliana Ospina;Gimnasia;Esgrima
+742;Natalia Suárez;Baloncesto;Voleibol,Esgrima
+840;Camila Quintero;Lucha,Béisbol,Squash;Hockey
+246;Paula Rojas;Judo,Voleibol;Tenis de mesa
+364;Ana Mejía;Rugby,Taekwondo,Karate;Natación,Bádminton
+366;Marta Suárez;Ajedrez;Taekwondo,Fútbol
+527;Julián Ortiz;Patinaje,Tenis de mesa;Lucha,Ciclismo
+546;Ana Vargas;Ajedrez,Ultimate;Escalada,Gimnasia
+559;Sebastián Rincón;Ajedrez;Triatlón
+153;Nicolás Silva;Gimnasia,Boxeo;Bádminton,Fútbol
+450;Camila Herrera;Patinaje;Pesas
+895;Daniel Herrera;Judo,Balonmano,Yoga;Atletismo
+862;Sofía Rincón;Judo,Ajedrez,Bádminton;Voleibol
+810;Sofía Gómez;Softbol;Boxeo
+396;Valentina Ruiz;Boxeo,Montañismo;Ajedrez
+639;Felipe Ramírez;Bádminton;Voleibol,Yoga
+112;Camila Castillo;Bádminton,Natación;Ciclismo
+725;Nicolás Quintero;Béisbol,Yoga;Taekwondo,Balonmano
+499;Andrés Díaz;Baloncesto,Judo;Yoga,Karate
+972;Laura Ortiz;Taekwondo,Béisbol,Atletismo;Hockey
+6;Valentina Ramírez;Escalada;Béisbol
+453;Daniel Díaz;Balonmano;Taekwondo
+506;Paula Mejía;Yoga,Karate;Esgrima
+307;Tomás Torres;Patinaje;Ajedrez
+266;Valentina Vargas;Gimnasia;Baloncesto
+201;Diego Ortiz;Ultimate,Softbol;Yoga,Ciclismo
+740;Paula Mejía;Montañismo,Tenis;Lucha
+185;Carlos Ruiz;Fútbol,Softbol;Montañismo
+583;Daniel Quintero;Softbol;Ajedrez
+373;Mateo Ruiz;Fútbol;Triatlón,Tenis
+557;Daniel Castillo;Atletismo;Yoga
+684;Camila Herrera;Boxeo,Escalada;Béisbol
+794;Natalia Quintero;Patinaje,Tenis,Pesas;Tenis de mesa
+946;Laura Romero;Baloncesto;Fútbol,Gimnasia
+335;Nicolás Herrera;Lucha,Bádminton,Esgrima;Atletismo
+72;Isabella Pardo;Taekwondo;Atletismo,Patinaje
+203;Tomás Mejía;Baloncesto,Tenis;Voleibol
+180;Daniela Mejía;Ultimate;Boxeo,Baloncesto
+822;Juliana Moreno;Bádminton,Taekwondo,Tenis;Esgrima
+9;Mateo Vargas;Bádminton,Béisbol;Softbol
+730;Marta Herrera;Escalada;Patinaje
+779;Samuel Peña;Judo,Softbol;Tenis de mesa,Boxeo
+143;Sebastián Moreno;Baloncesto,Atletismo,Esgrima;Fútbol,Gimnasia
+571;Samuel Cárdenas;Esgrima,Tenis,Lucha;Balonmano
+388;Daniela Rojas;Patinaje,Voleibol,Montañismo;Bádminton,Natación
+770;Juliana Rincón;Rugby;Balonmano,Baloncesto
+905;Tomás Mejía;Squash;Boxeo
+446;Sofía Moreno;Ultimate,Fútbol;Rugby,Taekwondo
+87;Mateo Medina;Tenis;Karate
+417;Luis Rincón;Voleibol;Triatlón,Tenis de mesa
+964;Marta Herrera;Triatlón,Squash,Yoga;Escalada,Balonmano
+662;Paula Ramírez;Karate;Hockey
+324;Paula Jiménez;Atletismo,Béisbol;Judo
+623;Samuel Ortiz;Lucha;Voleibol,Atletismo
+161;Andrés Quintero;Béisbol,Gimnasia;Yoga,Ciclismo
+178;Gabriela Ortiz;Rugby,Béisbol,Balonmano;Squash,Judo
+367;Carlos Medina;Patinaje,Voleibol,Balonmano;Béisbol
+548;Marta Silva;Lucha;Atletismo,Baloncesto
+706;Sofía Peña;Voleibol;Pesas,Tenis de mesa
+247;Sebastián Ortiz;Baloncesto,Lucha,Ultimate;Softbol
+681;Andrés Cruz;Karate,Softbol,Béisbol;Gimnasia
+538;Mariana Ruiz;Pesas;Judo
+786;Valentina Mejía;Softbol;Escalada
+599;Luis Gómez;Judo;Taekwondo,Hockey
+941;Andrés Herrera;Triatlón;Softbol,Voleibol
+425;Mateo Salazar;Tenis de mesa;Atletismo
+176;Isabella Silva;Hockey,Voleibol,Karate;Balonmano,Yoga
+500;Valentina Vargas;Karate;Montañismo,Bádminton
+882;Daniela Mejía;Taekwondo,Béisbol,Squash;Karate
+545;Samuel Peña;Gimnasia,Triatlón,Montañismo;Softbol,Atletismo
+208;Ana Ruiz;Pesas,Balonmano,Baloncesto;Judo
+802;Gabriela Peña;Squash,Ajedrez;Lucha,Esgrima
+93;Felipe Ruiz;Ajedrez,Judo,Béisbol;Ultimate,Lucha
+445;Carlos Torres;Montañismo,Escalada,Yoga;Lucha
+591;Diego Peña;Lucha,Fútbol,Taekwondo;Escalada
+45;Diego Rincón;Voleibol;Tenis,Taekwondo
+524;Sofía Romero;Yoga;Atletismo
+529;Mateo Mejía;Tenis;Bádminton,Baloncesto
+126;Gabriela Cárdenas;Squash;Ciclismo
+271;Daniel Castro;Rugby,Karate;Ajedrez,Squash
+272;Paula Mejía;Karate;Taekwondo,Escalada
+261;Luis Peña;Atletismo,Judo,Rugby;Patinaje,Softbol
+844;Paula Torres;Esgrima;Softbol,Ajedrez
+880;Gabriela Ortiz;Escalada;Ciclismo
+116;Paula Ruiz;Karate;Judo,Triatlón
+405;Felipe Ramírez;Ciclismo;Yoga
+503;Mateo Rojas;Hockey;Taekwondo,Softbol
+179;Nicolás Castro;Patinaje,Judo,Lucha;Triatlón,Softbol
+488;Isabella Castillo;Boxeo;Natación
+197;Felipe Vargas;Yoga,Hockey,Tenis;Natación
+783;Carlos Rojas;Boxeo,Voleibol,Yoga;Pesas,Judo
+817;Daniel Quintero;Hockey;Baloncesto,Esgrima
+969;Julián Romero;Softbol;Karate
+26;Ana Salazar;Ajedrez,Balonmano,Triatlón;Squash,Rugby
+811;Andrés Suárez;Pesas,Fútbol;Lucha,Ultimate
+376;Paula Torres;Ultimate;Natación,Voleibol
+773;Diego León;Fútbol;Hockey
+483;Felipe Mejía;Esgrima,Tenis;Squash,Boxeo
+743;Felipe Medina;Ciclismo,Taekwondo;Gimnasia
+497;Carlos Ramírez;Bádminton;Béisbol,Squash
+830;Daniela Vargas;Pesas;Hockey,Karate
+495;Luis Peña;Hockey,Taekwondo,Atletismo;Esgrima
+678;Marta Pardo;Tenis de mesa,Softbol,Karate;Gimnasia
+520;Ana Ramírez;Atletismo;Ciclismo,Gimnasia
+90;Paula Jiménez;Rugby,Tenis,Softbol;Escalada,Voleibol
+938;Marta Cruz;Taekwondo;Triatlón,Boxeo
+549;Carlos Rojas;Tenis;Ultimate
+13;Sebastián Ortiz;Gimnasia;Softbol
+607;Mateo Ruiz;Karate;Lucha
+565;Diego Moreno;Bádminton,Patinaje;Yoga
+52;Ana Ramírez;Escalada,Atletismo,Ajedrez;Béisbol,Gimnasia
+114;Laura Rincón;Esgrima;Voleibol,Tenis de mesa
+685;Mateo Ramírez;Judo;Ajedrez
+521;Luis Cárdenas;Voleibol;Escalada
+861;Carlos Jiménez;Karate,Natación;Ciclismo
+475;Julián Cárdenas;Rugby,Tenis;Patinaje,Béisbol
+543;Nicolás Cruz;Yoga;Ciclismo
+102;Daniela Ramírez;Ajedrez,Boxeo;Pesas,Ultimate
+44;Mariana Jiménez;Fútbol,Bádminton;Ciclismo,Gimnasia
+421;Andrés Pardo;Ajedrez;Gimnasia,Fútbol
+936;Ana Torres;Karate,Judo;Voleibol,Escalada
+693;Santiago Castro;Ultimate,Softbol;Fútbol
+852;Isabella Díaz;Tenis de mesa,Atletismo;Taekwondo
+448;Valentina Salazar;Ajedrez;Lucha,Squash
+709;Julián Cárdenas;Hockey,Ultimate;Rugby,Squash
+758;Sofía Romero;Balonmano,Natación;Hockey
+820;Natalia Pardo;Bádminton,Montañismo,Balonmano;Pesas
+34;Camila Silva;Balonmano,Atletismo,Rugby;Montañismo
+915;Andrés Cruz;Softbol,Pesas,Fútbol;Gimnasia,Patinaje
+96;Mariana Torres;Atletismo,Ciclismo,Softbol;Hockey,Squash
+797;Santiago Pardo;Softbol;Rugby
+449;Julián Peña;Pesas,Ajedrez;Béisbol
+363;Samuel Romero;Ajedrez,Softbol,Squash;Bádminton,Voleibol
+700;Daniela Jiménez;Hockey,Escalada;Ultimate
+955;Diego Ospina;Squash,Taekwondo,Lucha;Fútbol
+847;Felipe Salazar;Hockey,Gimnasia;Lucha,Escalada
+358;Isabella Herrera;Ciclismo,Gimnasia;Natación,Triatlón
+149;Diego Cárdenas;Triatlón;Montañismo
+330;Mariana Torres;Ciclismo,Montañismo,Softbol;Voleibol
+407;Santiago Díaz;Ajedrez,Ultimate;Montañismo
+467;Samuel Rincón;Esgrima,Softbol;Hockey,Judo
+908;Daniela Medina;Ajedrez,Baloncesto,Fútbol;Patinaje
+121;Santiago Cruz;Natación,Boxeo,Escalada;Atletismo
+885;Luis Rincón;Fútbol;Voleibol,Boxeo
+77;Samuel Peña;Triatlón;Escalada
+257;Nicolás Quintero;Ajedrez;Softbol
+399;Mateo Torres;Voleibol,Pesas,Tenis;Escalada
+291;Andrés Silva;Boxeo;Softbol
+657;Julián Moreno;Fútbol,Boxeo;Escalada
+260;Ana Salazar;Tenis de mesa,Natación,Karate;Bádminton
+609;Daniel Pardo;Rugby,Tenis;Softbol,Escalada
+158;Marta Castillo;Squash,Montañismo,Baloncesto;Ultimate,Softbol
+479;Daniel Silva;Yoga;Judo
+910;Ana Ruiz;Ciclismo,Ajedrez,Montañismo;Bádminton
+227;Diego Gómez;Gimnasia;Tenis de mesa,Natación
+913;Carlos Torres;Voleibol,Patinaje,Hockey;Ciclismo
+676;Ana Ruiz;Hockey,Voleibol;Ajedrez
+314;Marta Silva;Gimnasia;Esgrima,Pesas
+982;Isabella Quintero;Triatlón,Karate,Squash;Natación
+174;Mariana Vargas;Squash,Tenis de mesa,Judo;Balonmano
+611;Sebastián Moreno;Judo;Boxeo
+340;Marta Castro;Montañismo,Softbol,Balonmano;Voleibol
+78;Ana Vargas;Tenis de mesa;Balonmano,Escalada
+838;Valentina Jiménez;Escalada,Gimnasia,Balonmano;Natación
+122;Mariana Salazar;Fútbol;Atletismo
+648;Daniela Mejía;Atletismo,Hockey;Boxeo,Gimnasia
+633;Mateo Torres;Taekwondo;Patinaje
+980;Mariana Jiménez;Atletismo,Esgrima;Squash,Fútbol
+285;Samuel Moreno;Tenis;Taekwondo
+147;Santiago Herrera;Fútbol,Atletismo;Balonmano,Ciclismo
+265;Andrés Díaz;Tenis,Escalada,Taekwondo;Hockey,Montañismo
+517;Nicolás Pardo;Softbol,Judo;Gimnasia
+570;Daniela Ramírez;Boxeo;Bádminton
+679;Carlos Torres;Bádminton;Karate,Hockey
+279;Diego Rincón;Pesas,Karate,Tenis;Boxeo
+673;Nicolás Suárez;Atletismo,Rugby,Ciclismo;Tenis de mesa,Balonmano
+281;Tomás Ruiz;Bádminton,Béisbol,Rugby;Natación
+374;Laura León;Tenis;Voleibol
+766;Paula Medina;Tenis,Ajedrez;Yoga,Montañismo
+584;Paula Ruiz;Judo;Esgrima,Escalada
+649;Samuel Gómez;Boxeo,Balonmano,Béisbol;Ultimate,Ajedrez
+385;Tomás Vargas;Yoga,Voleibol,Squash;Montañismo,Taekwondo
+84;Valentina Mejía;Triatlón,Esgrima;Judo,Ultimate
+515;Tomás Ruiz;Softbol,Judo;Baloncesto
+393;Carlos Jiménez;Gimnasia;Ultimate
+101;Nicolás Herrera;Triatlón;Lucha
+720;Mariana Medina;Squash,Tenis de mesa;Ajedrez,Montañismo
+259;Samuel León;Tenis,Squash,Judo;Tenis de mesa,Ajedrez
+254;Isabella Castillo;Voleibol,Gimnasia,Hockey;Ultimate
+994;Valentina Rojas;Escalada;Softbol,Gimnasia
+748;Isabella Quintero;Boxeo,Montañismo;Squash
+222;Natalia Silva;Patinaje,Balonmano,Softbol;Esgrima
+552;Valentina Mejía;Ajedrez,Judo;Rugby,Hockey
+113;Mateo Jiménez;Fútbol,Tenis;Softbol,Balonmano
+221;Sebastián Romero;Pesas,Escalada,Karate;Balonmano
+371;Julián Rincón;Ajedrez;Fútbol,Atletismo
+732;Sofía Cárdenas;Natación;Taekwondo,Boxeo
+124;Isabella Herrera;Montañismo,Karate,Rugby;Softbol,Boxeo
+468;Ana Torres;Lucha,Atletismo,Bádminton;Béisbol,Natación
+904;Isabella Castro;Esgrima;Baloncesto
+194;Paula Ramírez;Bádminton,Boxeo;Fútbol
+218;Laura Cárdenas;Escalada,Voleibol;Baloncesto,Bádminton
+343;Andrés Suárez;Esgrima;Hockey,Ciclismo
+375;Daniel Pardo;Tenis,Ajedrez,Natación;Patinaje,Yoga
+869;Daniel Cruz;Hockey,Pesas,Natación;Balonmano
+141;Daniel Pardo;Karate;Baloncesto,Tenis
+739;Daniel Castro;Karate,Escalada,Judo;Lucha
+433;Santiago Silva;Ajedrez,Hockey;Fútbol
+327;Felipe Ruiz;Atletismo,Pesas,Rugby;Ciclismo,Gimnasia
+587;Felipe Torres;Judo,Squash,Escalada;Montañismo
+242;Camila Díaz;Yoga,Esgrima,Béisbol;Ajedrez
+646;Gabriela Ortiz;Judo,Tenis;Karate
+638;Natalia Herrera;Escalada;Hockey,Ultimate
+641;Santiago Díaz;Softbol;Gimnasia,Béisbol
+803;Nicolás Herrera;Ciclismo;Triatlón,Ultimate
+724;Gabriela Rincón;Tenis de mesa,Karate,Patinaje;Natación
+323;Daniel Castillo;Fútbol,Karate,Triatlón;Softbol
+43;Santiago Castillo;Lucha;Hockey
+65;Sebastián Ospina;Yoga,Tenis;Tenis de mesa
+296;Laura Gómez;Montañismo,Patinaje;Softbol
+357;Diego Peña;Rugby,Voleibol;Triatlón
+873;Felipe Ramírez;Softbol,Natación,Fútbol;Gimnasia
+614;Juliana Peña;Escalada,Triatlón;Gimnasia
+691;Felipe Rojas;Lucha,Karate;Hockey
+202;Isabella Castro;Karate;Voleibol
+49;Nicolás Pardo;Baloncesto;Ciclismo,Ultimate
+928;Mariana Mejía;Voleibol,Ciclismo;Hockey
+746;Mariana Jiménez;Squash;Atletismo,Béisbol
+354;Juliana Moreno;Ajedrez,Balonmano,Boxeo;Baloncesto
+73;Tomás Torres;Baloncesto,Pesas,Rugby;Atletismo,Fútbol
+600;Marta Suárez;Esgrima;Tenis de mesa
+927;Santiago Castro;Softbol,Tenis de mesa;Squash
+394;Sofía Rincón;Hockey,Natación,Ciclismo;Squash
+139;Mateo Ruiz;Voleibol,Karate;Montañismo
+831;Samuel Romero;Esgrima,Rugby,Voleibol;Tenis de mesa,Escalada
+523;Carlos Vargas;Natación;Hockey
+353;Felipe Torres;Natación;Gimnasia
+140;Laura León;Taekwondo,Triatlón,Baloncesto;Atletismo
+716;Natalia Castro;Pesas,Patinaje,Baloncesto;Boxeo,Tenis
+406;Juliana Cárdenas;Pesas,Squash;Esgrima
+692;Juliana Ortiz;Voleibol,Ultimate;Gimnasia,Karate
+593;Tomás Ramírez;Gimnasia;Squash,Atletismo
+819;Sebastián León;Tenis;Esgrima,Ultimate
+603;Andrés Castillo;Hockey,Tenis de mesa;Yoga,Escalada
+883;Samuel Gómez;Softbol;Triatlón,Boxeo
+991;Carlos Vargas;Taekwondo,Rugby;Yoga,Tenis
+289;Carlos Vargas;Patinaje,Lucha;Bádminton,Ajedrez
+294;Camila Castro;Natación,Triatlón;Fútbol,Escalada
+688;Paula Vargas;Taekwondo,Bádminton;Esgrima
+947;Daniel Silva;Ultimate;Atletismo
+736;Camila Silva;Yoga,Natación;Karate
+238;Sofía Peña;Karate,Voleibol;Gimnasia
+419;Carlos Ruiz;Béisbol,Taekwondo;Ajedrez,Patinaje
+918;Camila Herrera;Triatlón;Natación,Boxeo
+612;Natalia Cruz;Tenis de mesa;Squash,Karate
+814;Camila Castillo;Ajedrez,Natación,Rugby;Esgrima
+226;Mariana Mejía;Béisbol;Escalada,Montañismo
+731;Carlos Ramírez;Pesas;Taekwondo,Béisbol
+431;Felipe Vargas;Balonmano,Patinaje;Judo
+512;Mariana Jiménez;Balonmano,Tenis de mesa;Ciclismo
+97;Diego Moreno;Karate;Tenis
+372;Camila Quintero;Atletismo,Ajedrez;Boxeo
+670;Isabella Castro;Taekwondo,Tenis;Esgrima,Softbol
+99;Tomás Salazar;Voleibol,Escalada,Lucha;Squash
+575;Carlos Mejía;Tenis de mesa,Rugby,Gimnasia;Pesas
+809;Carlos Mejía;Triatlón,Escalada;Montañismo,Natación
+444;Marta Pardo;Bádminton;Béisbol,Pesas
+439;Nicolás Suárez;Ajedrez,Softbol;Esgrima,Baloncesto
+690;Natalia Silva;Atletismo,Montañismo,Squash;Voleibol,Ciclismo
+576;Sofía Gómez;Karate,Hockey;Ultimate,Escalada
+86;Camila Suárez;Ajedrez,Taekwondo;Patinaje,Karate
+986;Daniela Torres;Karate,Escalada,Softbol;Lucha
+64;Paula Medina;Montañismo,Softbol,Ciclismo;Natación
+490;Gabriela Rincón;Boxeo;Balonmano
+451;Mateo Ramírez;Baloncesto;Esgrima
+909;Samuel Ospina;Squash,Hockey;Softbol,Baloncesto
+533;Sebastián Ospina;Atletismo,Softbol;Hockey,Balonmano
+798;Mariana Torres;Tenis de mesa,Triatlón;Ajedrez,Natación
+621;Nicolás Silva;Fútbol;Triatlón
+945;Mateo Vargas;Escalada,Ciclismo;Esgrima,Voleibol
+256;Gabriela Rincón;Ajedrez,Tenis de mesa,Squash;Baloncesto,Lucha
+370;Valentina Jiménez;Squash,Hockey,Gimnasia;Tenis,Fútbol
+829;Nicolás Díaz;Judo;Karate,Pesas
+169;Sebastián Peña;Rugby;Tenis
+651;Luis Rincón;Tenis de mesa,Esgrima;Triatlón
+508;Natalia Suárez;Montañismo;Boxeo
+510;Juliana Ospina;Lucha,Ajedrez,Fútbol;Softbol
+321;Mateo Medina;Gimnasia,Esgrima,Voleibol;Ajedrez,Bádminton
+57;Andrés Silva;Gimnasia,Hockey,Tenis de mesa;Triatlón,Voleibol
+595;Nicolás Díaz;Hockey;Boxeo
+104;Ana Rojas;Hockey,Gimnasia;Taekwondo,Judo
+683;Julián Peña;Boxeo,Baloncesto,Rugby;Atletismo
+356;Mariana Salazar;Pesas,Taekwondo;Triatlón
+457;Felipe Rojas;Lucha,Pesas,Tenis de mesa;Ultimate,Baloncesto
+228;Isabella Suárez;Fútbol,Esgrima,Ultimate;Karate,Ciclismo
+710;Camila Díaz;Bádminton,Natación,Balonmano;Esgrima
+159;Carlos Jiménez;Gimnasia;Rugby
+60;Camila Castro;Triatlón,Squash;Montañismo
+66;Natalia Castillo;Judo,Ultimate;Esgrima
+51;Samuel Moreno;Hockey;Bádminton
+463;Tomás Medina;Squash,Esgrima;Pesas,Hockey
+69;Santiago Quintero;Rugby,Gimnasia,Taekwondo;Tenis de mesa
+553;Julián Gómez;Hockey;Rugby
+846;Natalia Cruz;Ajedrez;Pesas
+328;Juliana León;Atletismo;Baloncesto
+660;Laura Peña;Fútbol,Hockey;Judo
+480;Paula Rojas;Squash,Patinaje,Voleibol;Montañismo
+418;Marta Quintero;Escalada;Lucha,Voleibol
+163;Julián León;Gimnasia,Balonmano;Fútbol
+395;Andrés Quintero;Esgrima,Tenis,Fútbol;Balonmano,Boxeo
+856;Daniela Rojas;Boxeo,Escalada;Karate,Bádminton
+138;Camila Quintero;Fútbol,Ciclismo;Escalada,Boxeo
+965;Carlos Ramírez;Gimnasia,Tenis,Esgrima;Fútbol
+914;Sofía Moreno;Esgrima,Béisbol,Rugby;Karate,Atletismo
+975;Sebastián Gómez;Patinaje,Triatlón;Boxeo,Ajedrez
+968;Valentina Vargas;Montañismo,Softbol;Ajedrez,Pesas
+563;Santiago Pardo;Tenis de mesa,Esgrima,Tenis;Boxeo,Rugby
+472;Sofía Peña;Ultimate,Escalada,Lucha;Ajedrez,Tenis de mesa
+708;Valentina Ramírez;Ciclismo,Baloncesto;Karate,Béisbol
+455;Sebastián Romero;Baloncesto,Escalada;Bádminton,Esgrima
+459;Santiago Castro;Tenis,Rugby,Balonmano;Voleibol,Tenis de mesa
+25;Samuel León;Softbol,Squash;Tenis
+336;Daniela Ramírez;Yoga;Ciclismo
+970;Camila Silva;Ajedrez,Rugby;Fútbol
+664;Natalia Díaz;Judo,Natación;Squash,Gimnasia
+579;Julián Ospina;Natación;Karate
+900;Juliana Romero;Balonmano;Esgrima
+12;Paula Rojas;Ajedrez,Karate;Boxeo,Yoga
+860;Marta Castillo;Balonmano,Pesas;Baloncesto,Bádminton
+81;Carlos Rojas;Escalada,Yoga,Pesas;Boxeo,Squash
+427;Daniel Herrera;Judo;Atletismo
+889;Andrés Pardo;Ajedrez;Squash
+839;Julián Rincón;Ajedrez,Ciclismo,Voleibol;Softbol,Pesas
+502;Camila Silva;Taekwondo;Tenis de mesa,Squash
+401;Daniel Cruz;Lucha,Tenis;Softbol
+741;Sebastián Gómez;Rugby;Voleibol,Gimnasia
+698;Gabriela Ospina;Baloncesto,Fútbol;Hockey
+290;Sofía Romero;Natación,Balonmano;Bádminton,Boxeo
+67;Felipe Jiménez;Esgrima;Pesas
+850;Mariana Ramírez;Montañismo,Baloncesto,Boxeo;Pesas
+594;Gabriela Cárdenas;Voleibol,Tenis;Softbol
+675;Samuel Ospina;Fútbol,Esgrima,Gimnasia;Hockey,Patinaje
+995;Julián Ortiz;Tenis de mesa,Squash,Triatlón;Boxeo,Voleibol
+213;Andrés Cruz;Judo,Boxeo,Ajedrez;Rugby,Atletismo
+547;Luis Romero;Pesas,Bádminton;Taekwondo,Béisbol
+874;Juliana Cárdenas;Hockey,Ciclismo,Tenis;Montañismo
+350;Paula Ruiz;Béisbol,Patinaje;Ajedrez
+429;Sebastián Cárdenas;Bádminton,Hockey,Voleibol;Tenis
+519;Samuel Moreno;Hockey,Judo;Natación,Pesas
+398;Camila Pardo;Ciclismo;Judo,Ajedrez
+29;Carlos Ramírez;Triatlón,Squash,Boxeo;Tenis
+726;Daniela Ruiz;Hockey,Rugby,Esgrima;Escalada
+168;Paula Salazar;Tenis,Triatlón,Ultimate;Lucha
+442;Ana Ruiz;Bádminton,Boxeo,Tenis;Taekwondo
+435;Diego Ortiz;Gimnasia,Ciclismo;Rugby
+88;Laura Ospina;Fútbol,Patinaje,Atletismo;Softbol
+745;Santiago Castillo;Fútbol,Esgrima,Softbol;Béisbol,Lucha
+848;Juliana Peña;Patinaje,Ultimate,Esgrima;Béisbol
+855;Nicolás Silva;Karate,Balonmano,Pesas;Taekwondo
+329;Santiago Pardo;Bádminton,Baloncesto;Boxeo
+384;Isabella Díaz;Voleibol,Patinaje,Béisbol;Montañismo
+992;Sofía Romero;Tenis de mesa;Hockey,Escalada
+440;Daniela Medina;Boxeo,Béisbol;Lucha,Karate
+360;Gabriela Cárdenas;Balonmano,Tenis de mesa;Escalada,Béisbol
+864;Valentina Ruiz;Bádminton,Balonmano,Ciclismo;Softbol,Squash
+304;Mariana Ruiz;Voleibol;Squash
+573;Luis Ortiz;Voleibol,Rugby,Baloncesto;Escalada
+767;Sebastián Ospina;Karate,Béisbol;Ultimate
+859;Luis Ospina;Triatlón;Softbol
+825;Diego Peña;Baloncesto;Tenis,Judo
+531;Daniel Suárez;Triatlón;Boxeo,Escalada
+981;Diego Rincón;Taekwondo,Rugby,Hockey;Fútbol,Ciclismo
+930;Isabella Suárez;Rugby;Esgrima
+530;Laura Gómez;Ciclismo,Boxeo,Fútbol;Hockey,Yoga
+836;Sofía Ospina;Baloncesto,Béisbol;Escalada
+75;Nicolás Cruz;Softbol,Rugby;Baloncesto
+940;Sofía Peña;Escalada,Esgrima;Karate
+317;Andrés Castro;Montañismo;Gimnasia
+345;Julián Ospina;Ciclismo,Squash,Boxeo;Voleibol,Softbol
+62;Laura Gómez;Natación;Lucha
+267;Julián Romero;Esgrima,Fútbol;Rugby
+107;Carlos Mejía;Atletismo,Hockey;Montañismo,Taekwondo
+491;Nicolás Quintero;Atletismo;Patinaje
+703;Luis Moreno;Boxeo;Taekwondo
+212;Sofía Moreno;Ciclismo;Esgrima
+801;Tomás Salazar;Escalada,Baloncesto;Karate,Softbol
+738;Laura Ortiz;Voleibol,Gimnasia,Escalada;Boxeo,Ciclismo
+704;Marta Cruz;Natación,Atletismo;Lucha,Baloncesto
+210;Marta Pardo;Triatlón;Rugby
+386;Gabriela Romero;Escalada,Atletismo;Tenis,Bádminton
+274;Natalia Suárez;Lucha,Tenis de mesa,Ajedrez;Judo,Patinaje
+735;Julián Romero;Triatlón;Lucha
+117;Sebastián León;Gimnasia,Boxeo,Karate;Fútbol
+166;Laura Moreno;Ultimate;Escalada
+993;Andrés Silva;Béisbol,Baloncesto,Pesas;Tenis
+896;Paula Ramírez;Triatlón;Lucha
+92;Natalia Quintero;Hockey;Voleibol
+15;Felipe Mejía;Yoga,Patinaje;Softbol,Boxeo
+677;Luis León;Atletismo;Yoga
+148;Mariana Ramírez;Ajedrez;Fútbol
+816;Laura Rincón;Hockey,Esgrima;Escalada,Natación
+892;Camila Cruz;Bádminton,Judo,Natación;Escalada,Montañismo
+897;Sebastián Cárdenas;Triatlón,Bádminton,Montañismo;Escalada
+89;Daniel Castillo;Rugby,Baloncesto;Ajedrez,Ultimate
+232;Daniela Jiménez;Bádminton,Karate;Triatlón,Gimnasia
+478;Laura Romero;Béisbol,Yoga,Fútbol;Ultimate,Baloncesto
+985;Nicolás Pardo;Baloncesto,Ciclismo,Voleibol;Boxeo
+264;Sofía Cárdenas;Yoga;Tenis
+643;Diego Romero;Judo;Ajedrez,Gimnasia
+19;Diego Ospina;Baloncesto;Karate
+948;Paula Rojas;Balonmano,Ultimate;Pesas
+310;Daniela Salazar;Pesas,Gimnasia,Patinaje;Atletismo
+305;Diego León;Tenis,Baloncesto;Balonmano
+953;Santiago Suárez;Natación;Taekwondo
+231;Nicolás Castillo;Patinaje;Escalada,Softbol
+461;Diego Gómez;Taekwondo,Esgrima,Natación;Béisbol,Voleibol
+525;Andrés Silva;Ultimate,Softbol,Gimnasia;Karate
+507;Sebastián Gómez;Atletismo,Ultimate;Karate,Baloncesto
+966;Sofía Cárdenas;Yoga,Bádminton,Gimnasia;Hockey,Natación
+28;Marta Herrera;Escalada;Ajedrez,Boxeo
+55;Carlos Vargas;Patinaje,Boxeo;Fútbol
+558;Paula Jiménez;Ajedrez;Karate,Fútbol
+539;Diego León;Montañismo;Béisbol
+337;Samuel Cárdenas;Triatlón,Esgrima,Judo;Taekwondo
+813;Julián Ospina;Ciclismo,Squash;Béisbol
+390;Ana Medina;Ajedrez,Bádminton,Montañismo;Pesas
+615;Santiago Herrera;Tenis de mesa,Pesas;Lucha
+784;Sofía Ortiz;Atletismo,Ciclismo;Natación
+420;Sofía León;Ultimate,Ciclismo;Softbol,Baloncesto
+47;Tomás Ruiz;Atletismo,Lucha,Escalada;Béisbol
+333;Tomás Salazar;Ultimate,Yoga;Tenis,Balonmano
+282;Gabriela León;Natación,Escalada,Béisbol;Softbol
+544;Daniela Salazar;Ciclismo;Balonmano,Esgrima
+887;Carlos Ruiz;Tenis;Béisbol,Karate
+756;Marta Díaz;Taekwondo,Ciclismo;Béisbol
+952;Juliana Gómez;Fútbol,Baloncesto;Ajedrez
+749;Tomás Ruiz;Lucha,Baloncesto,Balonmano;Ciclismo
+537;Santiago Quintero;Voleibol,Karate;Lucha
+243;Mateo Vargas;Esgrima,Tenis,Karate;Ultimate
+627;Carlos Jiménez;Hockey;Boxeo
+320;Camila Suárez;Atletismo,Béisbol;Softbol
+577;Andrés Suárez;Pesas,Triatlón,Taekwondo;Yoga
+782;Marta Silva;Natación,Pesas;Voleibol
+284;Daniela Torres;Béisbol,Judo,Triatlón;Ultimate
+701;Samuel Rincón;Bádminton,Tenis,Triatlón;Boxeo,Pesas
+922;Paula Vargas;Tenis,Atletismo;Escalada,Béisbol
+596;Daniela Vargas;Ultimate,Pesas;Escalada
+805;Samuel Cárdenas;Lucha,Béisbol,Esgrima;Tenis
+239;Andrés Herrera;Natación,Taekwondo,Triatlón;Hockey
+42;Juliana Ospina;Atletismo;Fútbol,Yoga
+71;Diego León;Judo,Fútbol;Ultimate
+634;Laura Moreno;Yoga,Judo,Baloncesto;Pesas
+91;Sebastián Rincón;Softbol,Triatlón;Lucha
+631;Julián León;Béisbol;Esgrima,Ultimate
+890;Valentina Torres;Ajedrez,Béisbol;Yoga
+759;Andrés Silva;Tenis de mesa,Natación,Boxeo;Escalada,Softbol
+46;Isabella Quintero;Patinaje,Montañismo;Natación,Fútbol
+824;Mariana Salazar;Softbol,Pesas;Taekwondo
+361;Nicolás Díaz;Tenis de mesa,Triatlón,Karate;Bádminton
+40;Natalia Suárez;Montañismo;Pesas
+754;Ana Ramírez;Gimnasia;Pesas
+171;Felipe Ramírez;Taekwondo,Ajedrez;Karate
+635;Daniel Cruz;Squash,Rugby;Softbol,Fútbol
+872;Natalia Herrera;Yoga,Balonmano,Hockey;Ajedrez
+454;Paula Vargas;Triatlón;Bádminton
+262;Marta Herrera;Montañismo,Ajedrez,Gimnasia;Triatlón,Taekwondo
+875;Santiago Díaz;Escalada,Béisbol,Ultimate;Lucha,Gimnasia
+832;Ana Mejía;Ajedrez,Ultimate;Natación
+338;Ana Rojas;Softbol;Fútbol,Atletismo
+800;Isabella Cruz;Béisbol,Hockey,Ajedrez;Tenis,Karate
