@@ -2,10 +2,16 @@ package analisis;
 
 import deportes.Comunidad;
 import deportes.Estudiante;
+import deportes.Sistema;
 import deportes.SistemaDeportes;
+import deportes.SistemaDeportesFinal;
+import estructuras.ArbolAVL;
+import estructuras.ConjuntosDisjuntos;
 import estructuras.DLL;
 import estructuras.DLLNode;
+import estructuras.Monticulo;
 import estructuras.Queue;
+import estructuras.TablaHash;
 
 import java.io.File;
 import java.io.FileWriter;
@@ -19,7 +25,9 @@ import java.util.Arrays;
 import java.util.Locale;
 import java.util.Random;
 
-// Mide los tiempos de cada operacion y los guarda en resultados/tiempos.csv
+// Mide los tiempos de cada operacion y los guarda en resultados/tiempos.csv. Con --sistema se elige que
+// version medir: la de la Entrega 2 (SistemaDeportes), la final (SistemaDeportesFinal) o ambas, con los
+// mismos datos para poder compararlas
 public class Analizador {
 
     private static final int MAX_PRACTICA = 3;
@@ -34,7 +42,9 @@ public class Analizador {
     private static final int MAX_VUELTAS_CALENTAMIENTO = 30;
     private static final long NS_CALENTAMIENTO = 2_000_000_000L;
 
-    private static final String[] OPCIONES = {"tamanos", "vueltas", "calentamiento", "semilla", "deportes", "ids", "solo", "salida"};
+    private static final String[] OPCIONES = {"tamanos", "vueltas", "calentamiento", "semilla", "deportes", "ids", "solo",
+        "sistema", "salida"};
+    private static final int MAS_PEDIDOS = 5;
 
     private static long sumidero;
 
@@ -48,6 +58,7 @@ public class Analizador {
     private final long semilla;
     private final String deportes;
     private final boolean idsEnOrden;
+    private final String versiones;
     private final PrintWriter csv;
     private int avisos;
     private int omitidas;
@@ -56,13 +67,14 @@ public class Analizador {
     private boolean sinMemoria;
 
     private Analizador(int[] tamanos, int vueltas, int calentamiento, long semilla, String deportes,
-                       boolean idsEnOrden, PrintWriter csv) {
+                       boolean idsEnOrden, String versiones, PrintWriter csv) {
         this.tamanos = tamanos;
         this.vueltas = vueltas;
         this.calentamiento = calentamiento;
         this.semilla = semilla;
         this.deportes = deportes;
         this.idsEnOrden = idsEnOrden;
+        this.versiones = versiones;
         this.csv = csv;
     }
 
@@ -92,6 +104,7 @@ public class Analizador {
         String deportes = valor(args, "deportes", String.valueOf(MIN_DEPORTES));
         String ids = valor(args, "ids", "aleatorio");
         String solo = valor(args, "solo", "todo");
+        String versiones = valor(args, "sistema", "ambos");
         String salida = valor(args, "salida", "resultados/tiempos.csv");
         if (vueltas < 1 || calentamiento < 0) {
             throw new IllegalArgumentException("Hace falta al menos una vuelta medida y el calentamiento no puede ser negativo");
@@ -103,6 +116,9 @@ public class Analizador {
         if (!solo.equals("todo") && !solo.equals("estructuras") && !solo.equals("sistema")) {
             throw new IllegalArgumentException("--solo debe ser todo, estructuras o sistema");
         }
+        if (!versiones.equals("ambos") && !versiones.equals("entrega2") && !versiones.equals("final")) {
+            throw new IllegalArgumentException("--sistema debe ser ambos, entrega2 o final");
+        }
 
         File archivo = new File(salida).getAbsoluteFile();
         if (archivo.getParentFile() != null) {
@@ -111,7 +127,7 @@ public class Analizador {
         guardarAnterior(archivo);
         try (PrintWriter csv = new PrintWriter(new FileWriter(archivo))) {
             Analizador analizador = new Analizador(tamanos, vueltas, calentamiento, semilla, deportes,
-                    ids.equals("creciente"), csv);
+                    ids.equals("creciente"), versiones, csv);
             analizador.escribirEncabezado();
             analizador.ejecutar(solo);
             System.out.println("\nResultados en " + archivo);
@@ -128,7 +144,7 @@ public class Analizador {
                 medirEstructuras(5000);
             }
             if (!solo.equals("estructuras")) {
-                medirSistema(5000);
+                medirSistemas(5000);
             }
         } catch (OutOfMemoryError e) {
             System.out.println("Ni el precalentamiento cabe en la memoria: hay que subir -Xmx");
@@ -145,7 +161,7 @@ public class Analizador {
                     medirEstructuras(n);
                 }
                 if (!solo.equals("estructuras")) {
-                    medirSistema(n);
+                    medirSistemas(n);
                 }
             } catch (OutOfMemoryError e) {
                 System.out.println("Sin memoria con n = " + n + ": se deja de medir (subir -Xmx para llegar a tamanos mayores)");
@@ -227,6 +243,8 @@ public class Analizador {
             return t1 - t0;
         });
 
+        medirEstructurasNuevas(n, valores, orden, azar);
+
         medir("Queue", "dequeue", n, "", n, "O(1)", v -> {
             Queue<Integer> cola = new Queue<>(n);
             for (int i = 0; i < n; i++) {
@@ -245,17 +263,145 @@ public class Analizador {
         });
     }
 
-    private void medirSistema(int n) {
+    // las dos versiones con los mismos datos (el generador usa la misma semilla para cada n)
+    private void medirSistemas(int n) {
+        if (!versiones.equals("final")) {
+            medirSistema(n, false);
+        }
+        if (!versiones.equals("entrega2")) {
+            medirSistema(n, true);
+        }
+    }
+
+    // Estructuras de la entrega final: tabla hash frente al AVL para insertar y buscar, monticulo y conjuntos
+    // disjuntos. Las claves se insertan en orden aleatorio y se buscan BUSQUEDAS claves al azar
+    private void medirEstructurasNuevas(int n, Integer[] valores, int[] orden, Random azar) {
+        int[] buscados = GeneradorDatos.posicionesAlAzar(BUSQUEDAS, n, azar);
+
+        medir("TablaHash", "insertar", n, "", n, "O(1)", v -> {
+            TablaHash<Integer, Integer> tabla = new TablaHash<>();
+            long t0 = System.nanoTime();
+            for (int i = 0; i < n; i++) {
+                tabla.insertar(valores[orden[i]], valores[i]);
+            }
+            long t1 = System.nanoTime();
+            sumidero += tabla.size();
+            return t1 - t0;
+        });
+        TablaHash<Integer, Integer> tablaLlena = new TablaHash<>();
+        ArbolAVL<Integer, Integer> arbolLleno = new ArbolAVL<>();
+        for (int i = 0; i < n; i++) {
+            tablaLlena.insertar(valores[orden[i]], valores[i]);
+            arbolLleno.insertar(valores[orden[i]], valores[i]);
+        }
+        medir("TablaHash", "buscar", n, "", BUSQUEDAS, "O(1)", v -> {
+            long acumulado = 0;
+            long t0 = System.nanoTime();
+            for (int i = 0; i < BUSQUEDAS; i++) {
+                if (tablaLlena.buscar(valores[buscados[i]]) != null) {
+                    acumulado++;
+                }
+            }
+            long t1 = System.nanoTime();
+            sumidero += acumulado;
+            return t1 - t0;
+        });
+
+        medir("ArbolAVL", "insertar", n, "", n, "O(log n)", v -> {
+            ArbolAVL<Integer, Integer> arbol = new ArbolAVL<>();
+            long t0 = System.nanoTime();
+            for (int i = 0; i < n; i++) {
+                arbol.insertar(valores[orden[i]], valores[i]);
+            }
+            long t1 = System.nanoTime();
+            sumidero += arbol.size();
+            return t1 - t0;
+        });
+        medir("ArbolAVL", "buscar", n, "", BUSQUEDAS, "O(log n)", v -> {
+            long acumulado = 0;
+            long t0 = System.nanoTime();
+            for (int i = 0; i < BUSQUEDAS; i++) {
+                if (arbolLleno.buscar(valores[buscados[i]]) != null) {
+                    acumulado++;
+                }
+            }
+            long t1 = System.nanoTime();
+            sumidero += acumulado;
+            return t1 - t0;
+        });
+
+        DLL<Integer> desordenados = new DLL<>();
+        for (int i = 0; i < n; i++) {
+            desordenados.pushBack(valores[orden[i]]);
+        }
+        medir("Monticulo", "construir", n, "", n, "O(1)", v -> { // O(n) en total, O(1) por elemento
+            long t0 = System.nanoTime();
+            Monticulo<Integer> monticulo = Monticulo.construir(desordenados, Integer::compare);
+            long t1 = System.nanoTime();
+            sumidero += monticulo.size();
+            return t1 - t0;
+        });
+        medir("Monticulo", "extraerMaximo", n, "", n, "O(log n)", v -> {
+            Monticulo<Integer> monticulo = Monticulo.construir(desordenados, Integer::compare);
+            long acumulado = 0;
+            long t0 = System.nanoTime();
+            for (int i = 0; i < n; i++) {
+                acumulado += monticulo.extraerMaximo();
+            }
+            long t1 = System.nanoTime();
+            sumidero += acumulado;
+            return t1 - t0;
+        });
+
+        // uniones entre parejas al azar y luego busquedas del representante
+        int[] parejaA = new int[n];
+        int[] parejaB = new int[n];
+        for (int i = 0; i < n; i++) {
+            parejaA[i] = azar.nextInt(n);
+            parejaB[i] = azar.nextInt(n);
+        }
+        ConjuntosDisjuntos[] unidos = new ConjuntosDisjuntos[1];
+        medir("ConjuntosDisjuntos", "unir", n, "", n, "O(α(n))", v -> {
+            ConjuntosDisjuntos conjuntos = new ConjuntosDisjuntos();
+            conjuntos.asegurar(n);
+            long t0 = System.nanoTime();
+            for (int i = 0; i < n; i++) {
+                conjuntos.unir(parejaA[i], parejaB[i]);
+            }
+            long t1 = System.nanoTime();
+            sumidero += conjuntos.cantidadConjuntos();
+            unidos[0] = conjuntos;
+            return t1 - t0;
+        });
+        if (unidos[0] != null) {
+            ConjuntosDisjuntos conjuntos = unidos[0];
+            medir("ConjuntosDisjuntos", "buscar", n, "", BUSQUEDAS, "O(α(n))", v -> {
+                long acumulado = 0;
+                long t0 = System.nanoTime();
+                for (int i = 0; i < BUSQUEDAS; i++) {
+                    acumulado += conjuntos.buscar(buscados[i]);
+                }
+                long t1 = System.nanoTime();
+                sumidero += acumulado;
+                return t1 - t0;
+            });
+        }
+    }
+
+    private void medirSistema(int n, boolean esFinal) {
         int d = deportesPara(n);
         GeneradorDatos gen = new GeneradorDatos(semilla + n, d, MAX_PRACTICA, MAX_INTERESES);
         GeneradorDatos.DatosPrueba datos = gen.generar(n, idsEnOrden);
         String dTexto = String.valueOf(d);
-        describirDatos(datos, n, d);
-        SistemaDeportes[] ultimo = new SistemaDeportes[1];
+        String nombre = esFinal ? "SistemaDeportesFinal" : "SistemaDeportes";
+        if (!esFinal || versiones.equals("final")) {
+            describirDatos(datos, n, d);
+        }
+        Sistema[] ultimo = new Sistema[1];
 
-        boolean hecho = medir("SistemaDeportes", "registrar", n, dTexto, n, "O(log n)", v -> {
+        boolean hecho = medir(nombre, "registrar", n, dTexto, n, esFinal ? "O(1)" : "O(log n)", v -> {
             ultimo[0] = null;
-            SistemaDeportes s = new SistemaDeportes();
+            Sistema s = esFinal ? new SistemaDeportesFinal() : new SistemaDeportes();
             long acumulado = 0;
             long t0 = System.nanoTime();
             for (int i = 0; i < n; i++) {
@@ -275,14 +421,14 @@ public class Analizador {
             informar("Sin registrar no se puede medir lo demas con n = " + n);
             return;
         }
-        SistemaDeportes sistema = ultimo[0];
+        Sistema sistema = ultimo[0];
 
         int[] posBuscados = gen.posicionesAlAzar(BUSQUEDAS, n);
         int[] idsBuscados = new int[BUSQUEDAS];
         for (int i = 0; i < BUSQUEDAS; i++) {
             idsBuscados[i] = datos.ids[posBuscados[i]];
         }
-        medir("SistemaDeportes", "buscar", n, dTexto, BUSQUEDAS, "O(log n)", v -> {
+        medir(nombre, "buscar", n, dTexto, BUSQUEDAS, esFinal ? "O(1)" : "O(log n)", v -> {
             long acumulado = 0;
             long t0 = System.nanoTime();
             for (int i = 0; i < BUSQUEDAS; i++) {
@@ -300,7 +446,7 @@ public class Analizador {
 
         int k = Math.max(1, n / 10);
         int[] orden = gen.permutacion(n);
-        medir("SistemaDeportes", "eliminar", n, dTexto, k, "O(log n)", v -> {
+        medir(nombre, "eliminar", n, dTexto, k, esFinal ? "O(1)" : "O(log n)", v -> {
             int inicio = (v % 10) * k;
             long acumulado = 0;
             long t0 = System.nanoTime();
@@ -330,8 +476,10 @@ public class Analizador {
 
         int veces = Math.max(1, 100_000 / n);
 
-        describirComunidades(sistema, n);
-        medir("SistemaDeportes", "comunidades", n, dTexto, veces, "O(n log n)", v -> { // O(n log n + m): AVL por comunidad
+        if (!esFinal) {
+            describirComunidades(sistema, n);
+        }
+        medir(nombre, "comunidades", n, dTexto, veces, "O(n log n)", v -> { // O(n log n + m): AVL por comunidad
             long acumulado = 0;
             long t0 = System.nanoTime();
             for (int i = 0; i < veces; i++) {
@@ -348,7 +496,7 @@ public class Analizador {
         for (int i = 0; i < CONEXIONES; i++) {
             idsConexion[i] = datos.ids[posConexion[i]];
         }
-        medir("SistemaDeportes", "conexion_promedio", n, dTexto, CONEXIONES, "-", v -> {
+        medir(nombre, "conexion_promedio", n, dTexto, CONEXIONES, "-", v -> {
             long acumulado = 0;
             long t0 = System.nanoTime();
             for (int i = 0; i < CONEXIONES; i++) {
@@ -367,7 +515,7 @@ public class Analizador {
             cerrarAvisos();
         } else {
             int idAislado = n + 1;
-            medir("SistemaDeportes", "conexion_peor_caso", n, dTexto, veces, "O(n+m)", v -> {
+            medir(nombre, "conexion_peor_caso", n, dTexto, veces, esFinal ? "O(i α(n))" : "O(n+m)", v -> {
                 long acumulado = 0;
                 long t0 = System.nanoTime();
                 for (int i = 0; i < veces; i++) {
@@ -384,7 +532,7 @@ public class Analizador {
         }
 
         int vecesRanking = Math.max(1, 200_000 / d);
-        medir("SistemaDeportes", "ranking", n, dTexto, vecesRanking, "O(d)", v -> {
+        medir(nombre, "ranking", n, dTexto, vecesRanking, "O(d)", v -> {
             long acumulado = 0;
             long t0 = System.nanoTime();
             for (int i = 0; i < vecesRanking; i++) {
@@ -394,6 +542,49 @@ public class Analizador {
             sumidero += acumulado;
             return t1 - t0;
         });
+
+        // si dos estudiantes estan en la misma comunidad: la Entrega 2 recorre el grafo desde uno hasta
+        // encontrar al otro; la final compara los representantes de los conjuntos disjuntos
+        int parejas = esFinal ? BUSQUEDAS : veces;
+        medir(nombre, "misma_comunidad", n, dTexto, parejas, esFinal ? "O(α(n))" : "O(n+m)", v -> {
+            long acumulado = 0;
+            long t0 = System.nanoTime();
+            for (int i = 0; i < parejas; i++) {
+                if (sistema.mismaComunidad(idsBuscados[(v + i) % BUSQUEDAS], idsBuscados[(v + i + 1) % BUSQUEDAS])) {
+                    acumulado++;
+                }
+            }
+            long t1 = System.nanoTime();
+            sumidero += acumulado;
+            return t1 - t0;
+        });
+
+        // todos los estudiantes ordenados por ID: inorden del AVL en la Entrega 2, heapsort en la final
+        int vecesListar = Math.max(1, 20_000 / n);
+        medir(nombre, "listar_por_id", n, dTexto, vecesListar, esFinal ? "O(n log n)" : "O(n)", v -> {
+            long acumulado = 0;
+            long t0 = System.nanoTime();
+            for (int i = 0; i < vecesListar; i++) {
+                acumulado += sistema.estudiantesPorId().size();
+            }
+            long t1 = System.nanoTime();
+            sumidero += acumulado;
+            return t1 - t0;
+        });
+
+        if (esFinal) {
+            SistemaDeportesFinal fin = (SistemaDeportesFinal) sistema;
+            medir(nombre, "mas_pedidos", n, dTexto, vecesRanking, "O(d + k log d)", v -> {
+                long acumulado = 0;
+                long t0 = System.nanoTime();
+                for (int i = 0; i < vecesRanking; i++) {
+                    acumulado += fin.deportesMasPedidos(MAS_PEDIDOS).size();
+                }
+                long t1 = System.nanoTime();
+                sumidero += acumulado;
+                return t1 - t0;
+            });
+        }
     }
 
     private void describirDatos(GeneradorDatos.DatosPrueba datos, int n, int d) {
@@ -410,7 +601,7 @@ public class Analizador {
         csv.flush();
     }
 
-    private void describirComunidades(SistemaDeportes sistema, int n) {
+    private void describirComunidades(Sistema sistema, int n) {
         if (silencioso) {
             return;
         }
